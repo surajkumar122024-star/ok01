@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Visa Photo Maker (2x2 inch) — Free & Private | OLD TOOLS',
+  title: 'Visa Photo Maker (2x2 inch) — Free & Private',
   description: 'Create a visa photo online for free. Crop and resize to the standard 2x2 inch (51mm × 51mm) visa photo size instantly in your browser. No upload, 100% private.',
   keywords: 'visa photo maker, visa photo online, 2x2 visa photo, US visa photo size, visa photo online free',
   openGraph: {

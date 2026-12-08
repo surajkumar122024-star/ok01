@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Image Cropper — Free & Private | OLD TOOLS',
+  title: 'Image Cropper — Free & Private',
   description: 'Crop images instantly in your browser with precision. Free aspect ratio presets, no upload required, 100% private.',
   keywords: 'image cropper, crop image online, free image cropper, crop photo, aspect ratio cropper',
   openGraph: {

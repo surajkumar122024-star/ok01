@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Free Image to Text Converter (OCR) Online — OLD TOOLS',
+  title: 'Free Image to Text Converter (OCR) Online',
   description: 'Extract text from any image or screenshot online for free. No upload required, 100% private & browser-based. Supports 100+ languages.',
   keywords: ['image to text', 'ocr online', 'extract text from image', 'photo to text', 'jpg to text', 'png to text', 'screenshot to text', 'free ocr tool'],
   openGraph: {

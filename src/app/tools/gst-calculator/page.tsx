@@ -3,7 +3,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'GST Calculator – Add or Remove GST Online | OLD TOOLS',
+  title: 'GST Calculator – Add or Remove GST Online',
   description: 'Free GST calculator for India. Add GST to a price or remove GST from a GST-inclusive amount. Calculate the total GST and CGST/SGST split instantly.',
   keywords: 'gst calculator, gst calculator online, add gst calculator, remove gst calculator, gst inclusive calculator, reverse gst calculator, cgst sgst calculator',
   alternates: { canonical: '/tools/gst-calculator' },

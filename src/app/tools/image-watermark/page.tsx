@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Free Online Image Watermark Tool – Add Text & Logo | OLD TOOLS',
+  title: 'Free Online Image Watermark Tool – Add Text & Logo',
   description: 'Add text or image watermarks to your photos online for free. No upload required, 100% private & browser-based. Supports JPG, PNG, WebP.',
   keywords: ['image watermark', 'add watermark online', 'free watermark tool', 'watermark photo online', 'text watermark', 'logo watermark', 'watermark image no upload'],
   openGraph: {

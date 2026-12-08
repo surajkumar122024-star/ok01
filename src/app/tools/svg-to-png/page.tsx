@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Free SVG to PNG Converter – Convert SVG Online | OLD TOOLS',
+  title: 'Free SVG to PNG Converter – Convert SVG Online',
   description: 'Convert SVG files to PNG instantly in your browser. No upload required, 100% private. Choose custom size and scale.',
   keywords: ['svg to png', 'convert svg to png', 'svg converter online', 'free svg to png', 'svg to image', 'svg to png no upload'],
   openGraph: {

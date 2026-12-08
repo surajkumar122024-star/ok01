@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'PAN Card Photo Maker — Free & Private | OLD TOOLS',
+  title: 'PAN Card Photo Maker — Free & Private',
   description: 'Create a PAN card size photo online for free. Crop and resize to the standard 2.5cm × 3.5cm size instantly in your browser. No upload, 100% private.',
   keywords: 'pan card photo size, pan card photo maker, pan photo online, pan application photo, 2.5x3.5 photo size',
   openGraph: {

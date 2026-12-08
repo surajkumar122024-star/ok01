@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Free Image Rotate & Flip Tool – Rotate Images Online | OLD TOOLS',
+  title: 'Free Image Rotate & Flip Tool – Rotate Images Online',
   description: 'Rotate and flip images online for free. No upload required, 100% private & browser-based. Supports JPG, PNG, WebP. Rotate 90°, 180°, 270° or flip horizontally/vertically.',
   keywords: ['image rotate', 'rotate image online', 'flip image online', 'free image rotate', 'rotate jpg online', 'flip photo online', 'image rotate no upload'],
   openGraph: {

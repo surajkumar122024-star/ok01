@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'How to Use Base64 Encoder Decoder: The Complete 2026 Guide',
   description: 'Learn how to use a Base64 encoder decoder online — encode text, files, and images to Base64 or decode Base64 back to original data. Free, fast, and secure.',
   keywords: 'Base64 encoder decoder, free online tool, Base64 encoder decoder guide',

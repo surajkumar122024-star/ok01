@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Character Counter for Writing and SEO: The Complete 2026 Guide',
   description: 'Learn how to use an online character counter to track text length for SEO meta tags, social media posts, and writing limits. Free, instant, and accurate.',
   keywords: 'character counter, free online tool, character counter guide',

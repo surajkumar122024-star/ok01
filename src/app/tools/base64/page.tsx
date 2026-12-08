@@ -3,7 +3,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Base64 Encoder/Decoder Online — Free & Instant | OLD TOOLS',
+  robots: { index: false, follow: true },
+  title: 'Base64 Encoder/Decoder Online — Free & Instant',
   description: 'Convert text to Base64 or decode Base64 back to text instantly in your browser. Free, private, no sign-up.',
   keywords: 'base64 encoder decoder online, convert text to base64 online, base64 to text converter free, encode string to base64 online',
   alternates: { canonical: '/tools/base64' },

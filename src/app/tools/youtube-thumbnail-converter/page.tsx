@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'YouTube Thumbnail Converter (16:9) — Free & Private | OLD TOOLS',
+  title: 'YouTube Thumbnail Converter (16:9) — Free & Private',
   description: 'Convert any image to the perfect 1280×720 YouTube thumbnail ratio instantly in your browser. No upload required, 100% private, completely free.',
   keywords: 'youtube thumbnail converter, youtube thumbnail size, 16:9 image converter, youtube thumbnail maker, resize image for youtube',
   openGraph: {

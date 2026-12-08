@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'PDF Compressor — Reduce PDF File Size Free | OLD TOOLS',
+  title: 'PDF Compressor — Reduce PDF File Size Free',
   description: 'Compress PDF file size for free, right in your browser. Best for image-heavy and scanned PDFs. No upload — your file never leaves your device.',
   keywords: 'pdf compressor, compress pdf online, reduce pdf size, shrink pdf file size, free pdf compressor',
   alternates: { canonical: '/tools/pdf-compressor' },

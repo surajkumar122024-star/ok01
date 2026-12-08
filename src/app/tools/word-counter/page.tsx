@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: "Word Counter Online Free — Count Words, Characters & Sentences | OLD TOOLS",
+  title: "Word Counter Online Free — Count Words, Characters & Sentences",
   description:
     "Count words, characters, sentences, paragraphs and estimate reading time online for free, instantly.",
   keywords:

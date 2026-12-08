@@ -3,7 +3,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Split PDF Pages Online Free — Extract Pages | OLD TOOLS',
+  title: 'Split PDF Pages Online Free — Extract Pages',
   description: 'Extract or separate specific pages from a PDF online for free. No sign-up, 100% private and browser-based.',
   keywords: 'split pdf pages online free, extract pages from pdf online, pdf splitter no sign up, separate pdf pages online',
   alternates: { canonical: '/tools/pdf-split' },

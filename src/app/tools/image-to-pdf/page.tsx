@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Image to PDF Converter — Free & Private | OLD TOOLS',
+  title: 'Image to PDF Converter — Free & Private',
   description: 'Convert multiple JPG or PNG images into a single PDF file instantly in your browser. No upload required, 100% private, completely free.',
   keywords: 'image to pdf, jpg to pdf, png to pdf, convert images to pdf, free image to pdf converter',
   openGraph: {

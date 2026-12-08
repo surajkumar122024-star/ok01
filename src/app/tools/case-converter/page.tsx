@@ -3,7 +3,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Case Converter Online — UPPERCASE, lowercase, Title Case | OLD TOOLS',
+  robots: { index: false, follow: true },
+  title: 'Case Converter Online — UPPERCASE, lowercase, Title Case',
   description: 'Convert text between UPPERCASE, lowercase, Title Case, camelCase, snake_case and more, instantly and free.',
   keywords: 'case converter online, text case converter, convert text to title case online, camelcase to snake_case converter, uppercase to lowercase converter free',
   alternates: { canonical: '/tools/case-converter' },

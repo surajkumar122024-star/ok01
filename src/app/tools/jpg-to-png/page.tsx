@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'JPG to PNG Converter — Free & Instant | OLD TOOLS',
+  title: 'JPG to PNG Converter — Free & Instant',
   description: 'Convert JPG images to PNG format online for free. Lossless quality, supports transparency. 100% browser-based, no upload needed.',
   keywords: 'jpg to png, jpeg to png, convert jpg to png online, free jpg to png converter',
   openGraph: {

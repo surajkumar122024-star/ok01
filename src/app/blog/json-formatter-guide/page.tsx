@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'JSON Formatter Guide: Beautify, Validate & Debug JSON Online (2026)',
   description: 'Learn how to format, validate, and beautify JSON online for free. Step-by-step guide for developers to debug JSON data quickly and accurately.',
   keywords: 'JSON formatter, free online tool, JSON formatter guide',

@@ -4,7 +4,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Image to Base64 Converter — Free, No Upload | OLD TOOLS',
+  robots: { index: false, follow: true },
+  title: 'Image to Base64 Converter — Free, No Upload',
   description: 'Convert images to Base64 strings for CSS/HTML embedding, and decode Base64 back to images. 100% browser-based — nothing is uploaded.',
   keywords: 'image to base64, base64 to image, base64 image converter, encode image base64, css data uri generator',
   alternates: { canonical: '/tools/image-to-base64' },

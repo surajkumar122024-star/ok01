@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Image Resizer — Change Image Dimensions Free | OLD TOOLS',
+  title: 'Image Resizer — Change Image Dimensions Free',
   description: 'Resize images online for free. Change width and height with pixel-perfect accuracy. Maintain aspect ratio. 100% browser-based, no upload.',
   keywords: 'image resizer, resize image online, change image size, resize jpg, resize png, free image resizer',
   openGraph: {

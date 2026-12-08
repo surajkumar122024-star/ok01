@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Image Collage Maker — Combine Photos Free Online | OLD TOOLS',
+  title: 'Image Collage Maker — Combine Photos Free Online',
   description: 'Create a photo collage from multiple images online for free. Bulk upload, adjust grid layout, spacing and background. 100% browser-based, no upload needed.',
   keywords: 'image collage maker, photo collage online, bulk image collage, free collage maker, combine photos grid',
   openGraph: {

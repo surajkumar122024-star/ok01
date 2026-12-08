@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Strong Password Generator Guide: Create Secure Passwords Instantly (2026)',
   description: 'Learn how to generate strong, secure passwords online for free. Complete guide covering password strength, best practices, and account security tips.',
   keywords: 'strong password generator, free online tool, strong password generator guide',

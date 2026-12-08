@@ -3,7 +3,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'URL Encoder/Decoder Online — Free & Instant | OLD TOOLS',
+  robots: { index: false, follow: true },
+  title: 'URL Encoder/Decoder Online — Free & Instant',
   description: 'Encode or decode a URL online for free, instantly in your browser. Percent-encoding made simple and private.',
   keywords: 'url encoder decoder online, encode url online free, percent encoding tool online, convert url to encoded string',
   alternates: { canonical: '/tools/url-encoder' },

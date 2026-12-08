@@ -3,7 +3,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Strong Password Generator Online — Free & Secure | OLD TOOLS',
+  robots: { index: false, follow: true },
+  title: 'Strong Password Generator Online — Free & Secure',
   description: 'Generate a strong, random password online for free. Customize length and characters. Nothing is stored, 100% private.',
   keywords: 'strong password generator online, random password generator free, secure password generator no sign up, generate password online free',
   alternates: { canonical: '/tools/password-generator' },

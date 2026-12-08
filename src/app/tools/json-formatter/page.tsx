@@ -3,7 +3,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'JSON Formatter & Validator Online — Free | OLD TOOLS',
+  robots: { index: false, follow: true },
+  title: 'JSON Formatter & Validator Online — Free',
   description: 'Format, validate, and minify JSON online for free. Instant JSON beautifier and pretty print, right in your browser.',
   keywords: 'json formatter online, json beautifier free, validate json online, minify json online, json pretty print tool',
   alternates: { canonical: '/tools/json-formatter' },

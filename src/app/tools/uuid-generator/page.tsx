@@ -4,7 +4,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'UUID Generator — Free Online UUID v4 Generator | OLD TOOLS',
+  robots: { index: false, follow: true },
+  title: 'UUID Generator — Free Online UUID v4 Generator',
   description: 'Generate random UUID v4 (GUID) values instantly. Bulk generate up to 50 at once, one-click copy. 100% browser-based, free & private.',
   keywords: 'uuid generator, guid generator, uuid v4, random uuid online, generate uuid',
   alternates: { canonical: '/tools/uuid-generator' },

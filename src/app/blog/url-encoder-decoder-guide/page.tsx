@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'URL Encoder Decoder Guide: Encode & Decode URLs Instantly (2026)',
   description: 'Learn how to encode and decode URLs online for free. Complete guide to percent-encoding, special characters, and safe URL formatting for developers.',
   keywords: 'URL encoder decoder, free online tool, URL encoder decoder guide',

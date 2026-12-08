@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: true },
   title: 'Unit Converter Guide: Convert Length, Weight, Temperature & More (2026)',
   description: 'A complete guide to converting length, weight, temperature, area, volume, speed, data storage, and time online — free, instant, and accurate to international standards.',
   keywords: 'unit converter, metric to imperial converter, convert miles to km, convert kg to lbs, temperature converter',

@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Exam Photo Resizer (200x230px) — Free & Private | OLD TOOLS',
+  title: 'Exam Photo Resizer (200x230px) — Free & Private',
   description: 'Resize your photo for exam application forms online for free. Crop and resize to the common 200×230 pixel standard instantly in your browser. No upload, 100% private.',
   keywords: 'exam photo resizer, exam application photo size, 200x230 photo, ssc photo size, competitive exam photo online',
   openGraph: {
