@@ -23,6 +23,13 @@ export interface DocumentPhotoConfig {
   faqs?: { q: string; a: string }[];
   /** Slug key into toolContent data for the full rich content section (overview, steps, use cases, tips, FAQs, related tools). Takes priority over aboutText/faqs when provided. */
   contentSlug?: string;
+  /** When set, output is exactly this many pixels (used by exam presets) instead of mm x dpi. */
+  widthPx?: number;
+  heightPx?: number;
+  /** When true (needs minSizeKB and maxSizeKB), the file is encoded to land inside the KB range, padding with JPEG comment data if it comes out too small. */
+  enforceSizeRange?: boolean;
+  /** Extra UI rendered above the spec chips (e.g. a preset selector). */
+  headerSlot?: React.ReactNode;
 }
 
 export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
@@ -39,10 +46,16 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
     aboutText,
     faqs,
     contentSlug,
+    widthPx,
+    heightPx,
+    enforceSizeRange,
+    headerSlot,
   } = config;
 
-  const targetW = Math.round((widthMM / 25.4) * dpi);
-  const targetH = Math.round((heightMM / 25.4) * dpi);
+  const pxMode = widthPx !== undefined && heightPx !== undefined;
+  const targetW = pxMode ? (widthPx as number) : Math.round((widthMM / 25.4) * dpi);
+  const targetH = pxMode ? (heightPx as number) : Math.round((heightMM / 25.4) * dpi);
+  const rangeMode = !!(enforceSizeRange && minSizeKB && maxSizeKB);
   const aspectRatio = targetW / targetH;
 
   const [imageSrc, setImageSrc] = useState<string | null>(null);
@@ -56,6 +69,7 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
   const [resultUrl, setResultUrl] = useState<string | null>(null);
   const [resultSizeKB, setResultSizeKB] = useState<number | null>(null);
   const [processing, setProcessing] = useState(false);
+  const [sizeNote, setSizeNote] = useState<{ padded: boolean; overMax: boolean } | null>(null);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const overlayRef = useRef<HTMLDivElement>(null);
@@ -182,6 +196,65 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
     return dataUrl;
   };
 
+  const dataUrlToBytes = (dataUrl: string): Uint8Array => {
+    const bin = atob(dataUrl.split(",")[1]);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return bytes;
+  };
+
+  // Insert JPEG comment (COM) segments right after the SOI marker so the file
+  // reaches the minimum size without changing a single pixel.
+  const padJpeg = (bytes: Uint8Array, targetBytes: number): Uint8Array => {
+    const need = targetBytes - bytes.length;
+    if (need <= 0) return bytes;
+    const segments: Uint8Array[] = [];
+    let remaining = need;
+    while (remaining > 0) {
+      const total = Math.min(remaining, 65535); // marker(2) + length(2) + payload
+      if (total < 5) { // too small for a segment; widen the last one instead
+        break;
+      }
+      const seg = new Uint8Array(total);
+      seg[0] = 0xff; seg[1] = 0xfe;
+      const lenField = total - 2;
+      seg[2] = (lenField >> 8) & 0xff; seg[3] = lenField & 0xff;
+      seg.fill(0x20, 4);
+      segments.push(seg);
+      remaining -= total;
+    }
+    const padLen = segments.reduce((n, sg) => n + sg.length, 0);
+    const out = new Uint8Array(bytes.length + padLen);
+    out.set(bytes.subarray(0, 2), 0);
+    let off = 2;
+    for (const sg of segments) { out.set(sg, off); off += sg.length; }
+    out.set(bytes.subarray(2), off);
+    return out;
+  };
+
+  const encodeWithinRange = (canvas: HTMLCanvasElement, minKB: number, maxKB: number) => {
+    // Stay a little inside both limits: portals disagree on whether 1 KB is 1000 or 1024 bytes.
+    const lowBytes = minKB * 1024 + 512;
+    const highBytes = maxKB * 1000 - 500;
+    let lo = 0.3, hi = 1.0;
+    let best = dataUrlToBytes(canvas.toDataURL("image/jpeg", lo));
+    const atMin = best.length;
+    if (atMin <= highBytes) {
+      for (let i = 0; i < 9; i++) {
+        const mid = (lo + hi) / 2;
+        const b = dataUrlToBytes(canvas.toDataURL("image/jpeg", mid));
+        if (b.length <= highBytes) { best = b; lo = mid; } else { hi = mid; }
+      }
+    }
+    const overMax = best.length > highBytes;
+    let padded = false;
+    if (!overMax && best.length < lowBytes) {
+      best = padJpeg(best, lowBytes);
+      padded = true;
+    }
+    return { bytes: best, padded, overMax };
+  };
+
   const generatePhoto = () => {
     if (!imgRef.current) return;
     setProcessing(true);
@@ -195,6 +268,17 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
       const s = scale;
       ctx.drawImage(imgRef.current!, x / s, y / s, w / s, h / s, 0, 0, targetW, targetH);
 
+      if (rangeMode) {
+        const { bytes, padded, overMax } = encodeWithinRange(out, minSizeKB as number, maxSizeKB as number);
+        if (resultUrl && resultUrl.startsWith("blob:")) URL.revokeObjectURL(resultUrl);
+        const blob = new Blob([bytes as BlobPart], { type: "image/jpeg" });
+        setResultUrl(URL.createObjectURL(blob));
+        setResultSizeKB(Math.round((bytes.length / 1024) * 10) / 10);
+        setSizeNote({ padded, overMax });
+        setProcessing(false);
+        return;
+      }
+
       let finalUrl: string;
       if (maxSizeKB) {
         finalUrl = compressToTarget(out, maxSizeKB);
@@ -205,6 +289,7 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
 
       setResultUrl(finalUrl);
       setResultSizeKB(sizeKB);
+      setSizeNote(null);
       setProcessing(false);
     }, 50);
   };
@@ -218,9 +303,11 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
   };
 
   const reset = () => {
+    if (resultUrl && resultUrl.startsWith("blob:")) URL.revokeObjectURL(resultUrl);
     setImageSrc(null);
     setResultUrl(null);
     setResultSizeKB(null);
+    setSizeNote(null);
   };
 
   const getCursor = () => {
@@ -264,17 +351,26 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
     >
       <div className="space-y-6">
         {/* Spec Summary */}
+        {headerSlot}
         <div className="flex flex-wrap gap-3">
-          <div className="bg-primary/5 border border-primary/20 rounded-lg px-3 py-1.5 text-xs">
-            📐 Size: <strong>{widthMM}mm × {heightMM}mm</strong>
-          </div>
-          <div className="bg-primary/5 border border-primary/20 rounded-lg px-3 py-1.5 text-xs">
-            🖥️ Pixels: <strong>{targetW} × {targetH}px</strong> @ {dpi} DPI
-          </div>
-          {maxSizeKB && (
+          {!pxMode && (
             <div className="bg-primary/5 border border-primary/20 rounded-lg px-3 py-1.5 text-xs">
-              📦 Max size: <strong>{maxSizeKB}KB</strong>
+              📐 Size: <strong>{widthMM}mm × {heightMM}mm</strong>
             </div>
+          )}
+          <div className="bg-primary/5 border border-primary/20 rounded-lg px-3 py-1.5 text-xs">
+            🖥️ Pixels: <strong>{targetW} × {targetH}px</strong>{pxMode ? "" : <> @ {dpi} DPI</>}
+          </div>
+          {rangeMode ? (
+            <div className="bg-primary/5 border border-primary/20 rounded-lg px-3 py-1.5 text-xs">
+              📦 File size: <strong>{minSizeKB}–{maxSizeKB} KB</strong> (JPG)
+            </div>
+          ) : (
+            maxSizeKB && (
+              <div className="bg-primary/5 border border-primary/20 rounded-lg px-3 py-1.5 text-xs">
+                📦 Max size: <strong>{maxSizeKB}KB</strong>
+              </div>
+            )
           )}
         </div>
 
@@ -314,7 +410,7 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
           <div className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-500">
             <div className="flex items-center gap-2 text-sm font-semibold text-muted-foreground">
               <Crop size={16} />
-              Drag to position, resize the corner handle to crop (ratio locked to {widthMM}:{heightMM})
+              Drag to position, resize the corner handle to crop (ratio locked to {pxMode ? `${targetW}:${targetH}` : `${widthMM}:${heightMM}`})
             </div>
 
             {/* Canvas */}
@@ -359,7 +455,7 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
             {/* Actions */}
             <div className="flex gap-3 flex-wrap">
               <Button onClick={generatePhoto} disabled={processing} className="shadow-lg shadow-primary/20">
-                {processing ? "Processing..." : `Generate ${widthMM}×${heightMM}mm Photo`}
+                {processing ? "Processing..." : pxMode ? `Generate ${targetW}×${targetH}px JPG` : `Generate ${widthMM}×${heightMM}mm Photo`}
               </Button>
               {resultUrl && (
                 <Button variant="secondary" onClick={download}>
@@ -381,8 +477,17 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
                   <p className="font-semibold text-green-600 dark:text-green-400">✅ Ready to download</p>
                   <p className="text-muted-foreground">Dimensions: {targetW} × {targetH}px</p>
                   {resultSizeKB && <p className="text-muted-foreground">File size: {resultSizeKB} KB</p>}
-                  {minSizeKB && resultSizeKB && resultSizeKB < minSizeKB && (
+                  {!rangeMode && minSizeKB && resultSizeKB && resultSizeKB < minSizeKB && (
                     <p className="text-amber-600 dark:text-amber-400">⚠️ Below minimum recommended size ({minSizeKB}KB)</p>
+                  )}
+                  {rangeMode && sizeNote && !sizeNote.overMax && (
+                    <p className="text-muted-foreground">
+                      Target range {minSizeKB}–{maxSizeKB} KB: <span className="text-green-600 dark:text-green-400">inside the range</span>
+                      {sizeNote.padded ? " (the file was small, so harmless JPEG comment data was added to reach the minimum; the picture itself is unchanged)" : ""}
+                    </p>
+                  )}
+                  {rangeMode && sizeNote?.overMax && (
+                    <p className="text-amber-600 dark:text-amber-400">⚠️ Could not get under {maxSizeKB} KB at this size. Crop tighter on the subject or use a plainer background and try again.</p>
                   )}
                 </div>
               </div>
@@ -394,7 +499,7 @@ export default function DocumentPhotoClient(config: DocumentPhotoConfig) {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
             {[
               { icon: "🔒", title: "100% Private", desc: "All processing in your browser" },
-              { icon: "📏", title: "Exact Specs", desc: `${widthMM}×${heightMM}mm official size` },
+              { icon: "📏", title: "Exact Specs", desc: pxMode ? `${targetW}×${targetH}px preset` : `${widthMM}×${heightMM}mm official size` },
               { icon: "📱", title: "Mobile Ready", desc: "Works on any device" },
               { icon: "🆓", title: "Completely Free", desc: "No limits, no payment" },
             ].map((f) => (

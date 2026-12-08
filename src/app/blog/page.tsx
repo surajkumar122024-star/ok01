@@ -217,9 +217,9 @@ const blogs = [
   },
   {
     slug: 'exam-photo-size-guide',
-    title: 'Exam Application Photo Size Guide (200×230px)',
-    description: 'The common photo and file size specification for SSC, IBPS, Railways, and other competitive exam applications.',
-    date: 'July 20, 2026',
+    title: 'IBPS and SSC Photo & Signature Size 2026',
+    description: 'Pixel and KB limits for IBPS and SSC CGL/CHSL uploads, and how to fix a rejected file.',
+    date: 'December 8, 2026',
   },
   {
     slug: 'signature-resizer-guide',

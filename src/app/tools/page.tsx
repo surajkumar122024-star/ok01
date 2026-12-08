@@ -380,7 +380,7 @@ const tools = [
   name: "Exam Photo Resizer",
   slug: "exam-photo",
   category: "document-photos",
-  description: "Resize photo to 200x230px for exam application forms. Free & private.",
+  description: "Resize photo, signature, thumb and declaration to IBPS and SSC limits. Free & private.",
   icon: FileImage,
   color: "bg-indigo-600"
 },

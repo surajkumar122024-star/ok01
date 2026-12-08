@@ -47,7 +47,7 @@ const ALL_TOOLS: Record<string, { name: string; description: string }> = {
   'visa-photo': { name: 'Visa Photo Maker', description: 'Create a 2x2 inch (51x51mm) visa photo instantly. Free & private.' },
   'aadhaar-photo': { name: 'Aadhaar Photo Maker', description: 'Create a 3.5cm x 4.5cm Aadhaar enrollment photo instantly. Free & private.' },
   'pan-photo': { name: 'PAN Card Photo Maker', description: 'Create a 2.5cm x 3.5cm PAN card photo instantly. Free & private.' },
-  'exam-photo': { name: 'Exam Photo Resizer', description: 'Resize photo to 200x230px for exam application forms. Free & private.' },
+  'exam-photo': { name: 'Exam Photo Resizer', description: 'Resize photo, signature, thumb and declaration to IBPS and SSC limits. Free & private.' },
   'signature-resizer': { name: 'Signature Resizer', description: 'Resize signature to 140x60px for exam and application forms. Free & private.' },
   'unit-converter': { name: 'Unit Converter', description: 'Convert length, weight, temperature, area, volume, speed and more instantly. Free & private.' },
   'image-collage': { name: 'Image Collage Maker', description: 'Combine multiple photos into one grid collage. Bulk upload, custom layout. Free & private.' },

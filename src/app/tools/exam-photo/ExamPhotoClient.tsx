@@ -1,26 +1,62 @@
 "use client";
 
+import { useState } from "react";
 import DocumentPhotoClient from "@/components/DocumentPhotoClient";
+import { EXAM_PRESETS, EXAM_PRESETS_CHECKED } from "@/data/examPresets";
 
 export default function ExamPhotoClient() {
+  const [presetId, setPresetId] = useState(EXAM_PRESETS[0].id);
+  const preset = EXAM_PRESETS.find((p) => p.id === presetId) ?? EXAM_PRESETS[0];
+
+  const selector = (
+    <div className="space-y-3">
+      {(["IBPS", "SSC"] as const).map((group) => (
+        <div key={group} className="space-y-2">
+          <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            {group === "IBPS" ? "IBPS (PO, Clerk, RRB)" : "SSC (CGL, CHSL)"}
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {EXAM_PRESETS.filter((p) => p.group === group).map((p) => (
+              <button
+                key={p.id}
+                type="button"
+                onClick={() => setPresetId(p.id)}
+                aria-pressed={p.id === preset.id}
+                className={`rounded-lg border px-3 py-1.5 text-sm transition-colors ${
+                  p.id === preset.id
+                    ? "border-primary bg-primary/10 text-primary font-semibold"
+                    : "border-muted-foreground/20 hover:border-primary/50"
+                }`}
+              >
+                {p.label}
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+      <p className="text-xs text-muted-foreground">
+        Sizes last checked on {EXAM_PRESETS_CHECKED} against published summaries of the 2026 notices. Notices change
+        every cycle, so confirm the numbers in your own exam notice (ibps.in or ssc.gov.in) before you upload.
+      </p>
+    </div>
+  );
+
   return (
     <DocumentPhotoClient
-      toolTitle="Exam Photo Resizer"
-      toolDescription="Crop and resize your photo to the common 200×230 pixel size used by many competitive exam application forms. No upload, 100% private."
-      widthMM={16.93}
-      heightMM={19.49}
-      dpi={300}
-      maxSizeKB={50}
-      minSizeKB={20}
-      bgHint="Exam photo requirements vary by exam (SSC, Railway, Banking, UPSC, etc.). This tool uses a common 200×230px, 20–50KB standard — always double-check your specific exam's official notification before submitting."
-      fileNamePrefix="exam_photo"
+      key={preset.id}
+      toolTitle="Exam Photo, Signature & Thumb Resizer"
+      toolDescription="Resize and compress your photo, signature, thumb impression or handwritten declaration to the pixel and KB limits used by IBPS and SSC forms. Everything runs in your browser."
+      widthMM={0}
+      heightMM={0}
+      widthPx={preset.widthPx}
+      heightPx={preset.heightPx}
+      minSizeKB={preset.minKB}
+      maxSizeKB={preset.maxKB}
+      enforceSizeRange
+      bgHint={preset.rule}
+      fileNamePrefix={preset.fileNamePrefix}
       contentSlug="exam-photo"
-      aboutText="Competitive exam application portals — SSC, IBPS, Railways, and many state-level boards — commonly ask for a photo around 200×230 pixels with a file size between 20KB and 50KB, small enough to keep upload forms fast. Because exact pixel dimensions and size limits vary by exam, treat the numbers here as a solid starting point and cross-check them against your specific exam notification before uploading."
-      faqs={[
-        { q: 'Why do exam forms have such strict file size limits?', a: 'Government exam portals are built to handle thousands of simultaneous applicants, so small, compressed photo files (typically 20-50KB) keep the upload servers from getting overloaded.' },
-        { q: 'What if my exam asks for a different pixel size?', a: 'Use this tool to get close to the right proportions, then check the specific exam\'s notification PDF for exact width, height, and file size limits, since these differ between SSC, Railways, banking exams, and state boards.' },
-        { q: 'Should the photo be recent?', a: 'Yes — most exam boards require a photo taken within the last few months so it matches your appearance at the exam center for identity verification.' },
-      ]}
+      headerSlot={selector}
     />
   );
 }

@@ -2,12 +2,12 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'Exam Application Photo Size Guide (200×230px) — Free Tool (2026)',
-  description: 'The common photo and file size specification for SSC, IBPS, Railways, and other competitive exam applications, plus how to prepare a compliant photo for free.',
-  keywords: 'exam photo size, ssc photo size, ibps photo size, railway exam photo, competitive exam photo specification',
+  title: 'IBPS and SSC Photo & Signature Size 2026: Pixels, KB and Rules',
+  description: 'A one-page cheat sheet of the photo, signature, thumb and declaration sizes used in IBPS and SSC CGL/CHSL 2026 forms, and how to fix a rejected upload.',
+  keywords: 'ibps photo size, ibps signature size, ibps handwritten declaration size, ssc cgl signature size, ssc chsl photo, exam photo size 2026',
   openGraph: {
-    title: 'Exam Application Photo Size Guide (200×230px) — Free Tool (2026)',
-    description: 'The common photo and file size specification for SSC, IBPS, Railways, and other competitive exam applications, plus how to prepare a compliant photo for free.',
+    title: 'IBPS and SSC Photo & Signature Size 2026: Pixels, KB and Rules',
+    description: 'Photo, signature, thumb and declaration sizes for IBPS and SSC 2026 forms, plus fixes for rejected uploads.',
     url: '/blog/exam-photo-size-guide',
     type: 'article',
   },
@@ -19,7 +19,6 @@ export default function ExamPhotoArticle() {
     <article className="min-h-screen pt-32 pb-20 px-4">
       <div className="max-w-3xl mx-auto space-y-8">
 
-        {/* Header */}
         <div className="space-y-4">
           <div className="flex items-center gap-2 text-sm text-muted-foreground">
             <Link href="/blog" className="hover:text-foreground">Blog</Link>
@@ -27,15 +26,15 @@ export default function ExamPhotoArticle() {
             <span>Document Photos</span>
           </div>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight">
-            Exam Application Photo Size Guide (200×230px)
+            IBPS and SSC Photo &amp; Signature Size 2026
           </h1>
           <p className="text-muted-foreground text-lg">
-            Why exam portals demand such small file sizes, the common specification across SSC/IBPS/Railways, and how to prepare a compliant photo quickly.
+            The pixel and KB limits for IBPS and SSC CGL/CHSL uploads in one place, and what to do when a portal rejects your file.
           </p>
           <div className="flex items-center gap-4 text-sm text-muted-foreground">
-            <span>📅 July 2026</span>
+            <span>📅 Updated December 2026</span>
             <span>•</span>
-            <span>⏱ 6 min read</span>
+            <span>⏱ 4 min read</span>
             <span>•</span>
             <span>🏷 Document Photos</span>
           </div>
@@ -43,128 +42,97 @@ export default function ExamPhotoArticle() {
 
         <hr className="border-border" />
 
-        {/* Table of Contents */}
-        <nav className="glass rounded-xl border p-6 space-y-2 text-sm">
-          <p className="font-semibold mb-2">In this guide</p>
-          <ul className="space-y-1 list-disc list-inside text-muted-foreground">
-            <li><a href="#spec" className="hover:text-primary">The common exam photo specification</a></li>
-            <li><a href="#why-small" className="hover:text-primary">Why the file size limit is so small</a></li>
-            <li><a href="#how-to" className="hover:text-primary">How to prepare your photo, step by step</a></li>
-            <li><a href="#always-check" className="hover:text-primary">Always check your specific exam notification</a></li>
-            <li><a href="#mistakes" className="hover:text-primary">Common mistakes to avoid</a></li>
-            <li><a href="#faq" className="hover:text-primary">Frequently asked questions</a></li>
-          </ul>
-        </nav>
-
-        {/* Content */}
         <div className="prose prose-neutral dark:prose-invert max-w-none space-y-6 text-base leading-relaxed">
 
           <p>
-            Competitive exam applications — SSC, IBPS, Indian Railways, and many state-level boards —
-            are notorious for strict, often tiny photo upload limits that catch applicants off guard.
-            A typical phone photo is many times too large in both dimensions and file size, and
-            portals rarely explain clearly why an upload failed.
+            Application portals reject uploads that miss the stated pixel size or KB range, and the error message
+            rarely says which one you missed. The sizes below were checked on 8 December 2026 against several
+            published summaries of the IBPS and SSC 2026 notices. Notices change every cycle, so confirm the numbers
+            in your own notice on ibps.in or ssc.gov.in before you upload.
           </p>
 
-          <h2 id="spec" className="text-2xl font-bold mt-8">The Common Exam Photo Specification</h2>
-          <div className="glass rounded-xl border p-6 space-y-2 text-sm">
-            <p><strong>Dimensions:</strong> Approximately 200 × 230 pixels</p>
-            <p><strong>File size:</strong> Between 20KB and 50KB</p>
-            <p><strong>Background:</strong> Plain, light background recommended</p>
-            <p><strong>Recency:</strong> A recent photo for identity verification at the exam center</p>
+          <h2 className="text-2xl font-bold mt-8">IBPS (PO, Clerk, RRB)</h2>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="text-left border-b border-border">
+                  <th className="py-2 pr-4">Upload</th>
+                  <th className="py-2 pr-4">Pixels</th>
+                  <th className="py-2 pr-4">File size</th>
+                  <th className="py-2">Format</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-border"><td className="py-2 pr-4">Photograph</td><td className="py-2 pr-4">200 × 230</td><td className="py-2 pr-4">20–50 KB</td><td className="py-2">JPG/JPEG</td></tr>
+                <tr className="border-b border-border"><td className="py-2 pr-4">Signature</td><td className="py-2 pr-4">140 × 60</td><td className="py-2 pr-4">10–20 KB</td><td className="py-2">JPG/JPEG</td></tr>
+                <tr className="border-b border-border"><td className="py-2 pr-4">Left thumb impression</td><td className="py-2 pr-4">240 × 240</td><td className="py-2 pr-4">20–50 KB</td><td className="py-2">JPG/JPEG</td></tr>
+                <tr><td className="py-2 pr-4">Handwritten declaration</td><td className="py-2 pr-4">800 × 400</td><td className="py-2 pr-4">50–100 KB</td><td className="py-2">JPG/JPEG</td></tr>
+              </tbody>
+            </table>
           </div>
+
+          <h2 className="text-2xl font-bold mt-8">SSC CGL and CHSL</h2>
           <p>
-            These numbers are widely used as a common baseline across SSC, banking (IBPS), Railways,
-            and several state-level competitive exams — but treat them as a solid starting point rather
-            than a guarantee for every single exam notification.
+            For the 2026 CGL and CHSL applications, the photograph is captured live inside the form, so there is no
+            photo file to resize. Only the signature is uploaded: a JPG/JPEG of 10–20 KB, about 6.0 × 2.0 cm. The notice
+            gives centimetres rather than pixels, so any pixel size you see online (for example 472 × 157 at 200 DPI)
+            is a conversion, not an official figure.
+          </p>
+          <p>
+            Older guides, and this site until now, often described 200 × 230 px as a general rule for SSC. That figure
+            belongs to IBPS-style forms, so check your SSC notice instead of assuming it.
           </p>
 
-          <h2 id="why-small" className="text-2xl font-bold mt-8">Why the File Size Limit Is So Small</h2>
-          <p>
-            Government exam portals handle enormous simultaneous traffic during registration
-            windows — sometimes millions of applicants uploading documents within the same few days
-            before a deadline. Small, heavily compressed photo files, typically capped between 20KB
-            and 50KB, keep the upload servers responsive under that load, rather than buckling under
-            the combined weight of full-resolution photos from every applicant.
-          </p>
-
-          <h2 id="how-to" className="text-2xl font-bold mt-8">How to Prepare Your Photo, Step by Step</h2>
-          <ol className="list-decimal pl-6 space-y-2">
-            <li>Take a recent, clear photo against a plain background suitable for identity verification.</li>
-            <li>Open the <Link href="/tools/exam-photo" className="text-primary underline underline-offset-2">Exam Photo Resizer</Link> tool and upload your photo.</li>
-            <li>Crop toward the 200×230 pixel proportions.</li>
-            <li>Check the resulting file size falls within your exam&apos;s stated KB range.</li>
-            <li>Download and, if needed, compress further with the{' '}
-              <Link href="/tools/compressor" className="text-primary underline underline-offset-2">Image Compressor</Link>{' '}
-              to hit an unusually small limit.
-            </li>
-          </ol>
-
-          <h2 id="always-check" className="text-2xl font-bold mt-8">Always Check Your Specific Exam Notification</h2>
-          <p>
-            This is worth repeating clearly: exact pixel dimensions and file size limits genuinely vary
-            between exams, sometimes significantly. Before finalizing your photo, open your specific
-            exam&apos;s official notification PDF and confirm the exact requirement stated there — using
-            this tool&apos;s common specification as your starting crop, then adjusting further only if your
-            exam&apos;s notification states something different.
-          </p>
-
-          <h2 id="mistakes" className="text-2xl font-bold mt-8">Common Mistakes to Avoid</h2>
+          <h2 className="text-2xl font-bold mt-8">Why uploads get rejected</h2>
           <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Uploading a full-resolution photo</strong> — most portals reject files well above the stated KB limit outright.</li>
-            <li><strong>Assuming every exam uses identical dimensions</strong> — always cross-check the specific notification.</li>
-            <li><strong>Using an old photo</strong> — exam centers use this photo for identity verification against your admit card, so recency matters.</li>
-            <li><strong>Waiting until the deadline to discover the requirement</strong> — check the spec early so there&apos;s time to prepare, rather than scrambling right before registration closes.</li>
+            <li><strong>Wrong dimensions:</strong> a phone photo is thousands of pixels wide, far above the preferred size.</li>
+            <li><strong>Over the maximum KB:</strong> the file needs more compression or a tighter crop.</li>
+            <li><strong>Under the minimum KB:</strong> very common with small images like a 140 × 60 signature, which can compress to only a few KB.</li>
+            <li><strong>Wrong content:</strong> a signature in capital letters, a declaration cut off at the edge, or a thumb impression in the wrong ink.</li>
           </ul>
 
-          <h2 className="text-2xl font-bold mt-8">Use the exam notification as the final authority</h2><p>Competitive exams and school or university portals can set different photo dimensions, file-size limits, background rules, and naming conventions. Requirements can also change between exam cycles. Always use the latest official information bulletin for the exact exam and year.</p><p>Prepare the photo only after checking whether the portal wants a recent colour photograph, a live capture, or a scanned printed photo. Save the final file in the requested format and size, then reopen it to confirm that it is not corrupted and that the face remains clearly visible.</p>
-          <h2 id="faq" className="text-2xl font-bold mt-8">Frequently Asked Questions</h2>
+          <h2 className="text-2xl font-bold mt-8">If the file is too small</h2>
+          <p>
+            A &quot;file too small&quot; error means the JPG is under the minimum KB. You can raise the JPEG quality, but
+            a small, plain image may still stay under the limit. The{' '}
+            <Link href="/tools/exam-photo" className="text-primary hover:underline">Exam Photo Resizer</Link> handles this
+            by adding harmless JPEG comment data until the file reaches the range. The picture itself does not change.
+          </p>
+
+          <h2 className="text-2xl font-bold mt-8">Writing rules that apply to the paper uploads</h2>
+          <ul className="list-disc pl-6 space-y-2">
+            <li>Signature: black ink on plain white paper, and not entirely in capital letters.</li>
+            <li>Left thumb impression: blue or black ink on white paper.</li>
+            <li>Handwritten declaration: English, black pen, white paper, not in capital letters, with the full text visible in the image.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold mt-8">Frequently Asked Questions</h2>
           <div className="space-y-4">
             <div>
-              <p className="font-semibold">Why do exam forms have such strict file size limits?</p>
-              <p className="text-muted-foreground">Government exam portals handle thousands to millions of simultaneous applicants, so small, compressed photo files keep upload servers from getting overloaded.</p>
+              <p className="font-semibold">Do I upload a photo for SSC CGL 2026?</p>
+              <p className="text-muted-foreground">According to the 2026 notice as summarised by several sources, the photo is captured live and only the signature is uploaded. Confirm in the notice for your exam.</p>
             </div>
             <div>
-              <p className="font-semibold">What if my exam asks for a different pixel size?</p>
-              <p className="text-muted-foreground">Use this tool to get close to the right proportions, then check the specific exam&apos;s notification PDF for exact width, height, and file size limits.</p>
+              <p className="font-semibold">Are the IBPS pixel sizes mandatory?</p>
+              <p className="text-muted-foreground">Sources describe the pixel sizes as preferred dimensions and the KB range as the limit. Stay as close to both as you can.</p>
             </div>
             <div>
-              <p className="font-semibold">Should the photo be recent?</p>
-              <p className="text-muted-foreground">Yes — most exam boards require a photo taken within the last few months so it matches your appearance at the exam center for identity verification.</p>
+              <p className="font-semibold">My exam is not IBPS or SSC. Which size do I use?</p>
+              <p className="text-muted-foreground">Use the numbers in your own notice. You can set custom sizes with the Signature Resizer or Image Resizer, then compress with the Image Compressor.</p>
             </div>
             <div>
-              <p className="font-semibold">What if my compressed photo is still above the KB limit?</p>
-              <p className="text-muted-foreground">Run it through the Image Compressor for further size reduction — lowering the quality slightly usually gets an already-small photo under a tight KB limit.</p>
-            </div>
-            <div>
-              <p className="font-semibold">Is my photo uploaded anywhere while using this tool?</p>
-              <p className="text-muted-foreground">No, cropping and resizing happen entirely in your browser — nothing is uploaded to a server.</p>
-            </div>
-            <div>
-              <p className="font-semibold">Can I use the same photo for multiple exam applications?</p>
-              <p className="text-muted-foreground">Only if the size and recency requirements match; many exams share similar specs, but it&apos;s worth verifying each notification individually before reusing a photo.</p>
-            </div>
-            <div>
-              <p className="font-semibold">What format should the photo be in?</p>
-              <p className="text-muted-foreground">Most exam portals accept JPG specifically; check your exam&apos;s notification, since a few portals may accept PNG as well.</p>
+              <p className="font-semibold">Is my image uploaded anywhere?</p>
+              <p className="text-muted-foreground">No. The resizer runs in your browser, so the file stays on your device.</p>
             </div>
           </div>
 
-          <h2 className="text-2xl font-bold mt-8">Related Tools</h2>
-          <ul className="list-disc pl-6 space-y-2">
-            <li><Link href="/tools/signature-resizer" className="text-primary hover:underline">Signature Resizer</Link> — most exam applications also require a small resized signature scan.</li>
-            <li><Link href="/tools/compressor" className="text-primary hover:underline">Image Compressor</Link> — reduce file size further if your exam&apos;s limit is unusually small.</li>
-            <li><Link href="/tools/image-size-checker" className="text-primary hover:underline">Image Size Checker</Link> — verify exact dimensions and file size before uploading.</li>
-          </ul>
-
-          {/* CTA */}
           <div className="mt-10 p-6 bg-primary/10 rounded-2xl text-center space-y-3">
-            <p className="font-bold text-lg">Ready to prepare your exam photo?</p>
+            <p className="font-bold text-lg">Ready to prepare your exam files?</p>
             <Link
               href="/tools/exam-photo"
               className="inline-block px-6 py-3 bg-primary text-primary-foreground rounded-xl font-semibold hover:opacity-90 transition"
             >
-              Try Exam Photo Resizer Free →
+              Open the Exam Photo Resizer →
             </Link>
           </div>
 
