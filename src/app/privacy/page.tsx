@@ -2,7 +2,7 @@ import { Metadata } from "next";
 import { CookiePreferencesButton } from "@/components/CookiePreferencesButton";
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy — OLD TOOLS',
+  title: 'Privacy Policy',
   description: 'How OLD TOOLS handles website data, browser-based file processing, cookies, analytics, and advertising.',
   alternates: { canonical: '/privacy' },
 };

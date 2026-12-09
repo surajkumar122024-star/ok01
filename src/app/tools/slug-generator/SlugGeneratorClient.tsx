@@ -10,15 +10,43 @@ export default function SlugGeneratorClient() {
   const [separator, setSeparator] = useState<'-' | '_'>('-')
   const [lowercase, setLowercase] = useState(true)
   const [copied, setCopied] = useState(false)
+  const [removeStopWords, setRemoveStopWords] = useState(false)
+  const [maxLength, setMaxLength] = useState('')
+
+  const STOP_WORDS = new Set([
+    'a', 'an', 'the', 'and', 'or', 'but', 'of', 'to', 'in', 'on', 'at', 'for', 'with', 'by', 'from', 'is', 'are', 'was', 'were', 'be', 'it', 'as', 'that', 'this',
+  ])
 
   const generateSlug = (input: string) => {
-    let slug = input
+    let cleaned = input
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
-      .replace(/[^a-zA-Z0-9\s-_]/g, '')
+      .replace(/&/g, ' and ')
+      .replace(/['\u2019]/g, '')
+      .replace(/[^a-zA-Z0-9\s_-]/g, ' ')
       .trim()
-      .replace(/\s+/g, separator)
-      .replace(/[-_]+/g, separator)
+
+    let words = cleaned.split(/[\s_-]+/).filter(Boolean)
+
+    if (removeStopWords) {
+      const kept = words.filter((w) => !STOP_WORDS.has(w.toLowerCase()))
+      // never return an empty slug just because every word was a stop word
+      if (kept.length > 0) words = kept
+    }
+
+    let slug = words.join(separator)
+
+    const limit = parseInt(maxLength, 10)
+    if (!isNaN(limit) && limit > 0 && slug.length > limit) {
+      // cut at the last whole word that fits
+      const cut = slug.slice(0, limit)
+      if (slug.charAt(limit) === separator) {
+        slug = cut
+      } else {
+        const idx = cut.lastIndexOf(separator)
+        slug = idx > 0 ? cut.slice(0, idx) : cut
+      }
+    }
 
     if (lowercase) slug = slug.toLowerCase()
     return slug
@@ -105,6 +133,43 @@ export default function SlugGeneratorClient() {
               </div>
             </div>
 
+            {/* Stop words */}
+            <div className="space-y-2">
+              <p className="text-xs text-muted-foreground">Stop words (a, the, of, and...)</p>
+              <div className="flex gap-2">
+                <button
+                  onClick={() => setRemoveStopWords(false)}
+                  className={`px-4 py-2 rounded-xl text-sm font-semibold transition ${
+                    !removeStopWords ? 'bg-primary text-primary-foreground' : 'bg-muted/40 hover:bg-muted'
+                  }`}
+                >
+                  Keep
+                </button>
+                <button
+                  onClick={() => setRemoveStopWords(true)}
+                  className={`px-4 py-2 rounded-xl text-sm font-semibold transition ${
+                    removeStopWords ? 'bg-primary text-primary-foreground' : 'bg-muted/40 hover:bg-muted'
+                  }`}
+                >
+                  Remove
+                </button>
+              </div>
+            </div>
+
+            {/* Max length */}
+            <div className="space-y-2">
+              <label htmlFor="slug-max" className="text-xs text-muted-foreground block">Max length (characters)</label>
+              <input
+                id="slug-max"
+                type="number"
+                min={1}
+                value={maxLength}
+                onChange={(e) => setMaxLength(e.target.value)}
+                placeholder="No limit"
+                className="w-32 px-3 py-2 rounded-xl bg-muted/30 border outline-none focus:border-primary text-sm"
+              />
+            </div>
+
           </div>
         </div>
 
@@ -124,6 +189,14 @@ export default function SlugGeneratorClient() {
           <p className="text-lg font-mono break-all text-foreground min-h-[32px]">
             {slug || <span className="text-muted-foreground">your-slug-will-appear-here</span>}
           </p>
+          {slug && (
+            <p className="text-xs text-muted-foreground">{slug.length} characters, {slug.split(separator).length} words</p>
+          )}
+          {text && /[^\u0000-\u024f\s\d\p{P}\p{S}]/u.test(text) && (
+            <p className="text-xs text-amber-600 dark:text-amber-400">
+              Letters from non-Latin scripts (for example Hindi) are dropped from slugs. Type the title in English letters (transliterate it) to keep those words.
+            </p>
+          )}
         </div>
 
         {/* Examples */}
@@ -135,6 +208,7 @@ export default function SlugGeneratorClient() {
               'Hello World! 123',
               'The Best SEO Tips 2026',
               'How to Code in Next.js',
+              "Tom & Jerry: The Cat's Best Chase",
             ].map((example) => (
               <button
                 key={example}

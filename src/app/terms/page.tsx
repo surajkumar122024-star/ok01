@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service — OLD TOOLS',
+  title: 'Terms of Service',
   description: 'The terms and conditions governing your use of OLD TOOLS\'s free, browser-based image, PDF, and text tools.',
   alternates: { canonical: '/terms' },
 };

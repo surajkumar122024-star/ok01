@@ -3,7 +3,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Free Barcode Generator Online — No Sign-Up — OLD TOOLS',
+  title: 'Free Barcode Generator Online — No Sign-Up',
   description: 'Generate a scannable barcode (CODE128, EAN-13, UPC, and more) instantly in your browser. Free, no sign-up, no watermark — download as PNG or SVG.',
   keywords: 'barcode generator, free barcode generator, generate barcode online, code128 generator, ean13 barcode, upc barcode generator',
   alternates: { canonical: '/tools/barcode-generator' },

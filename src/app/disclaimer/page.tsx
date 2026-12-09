@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Disclaimer — OLD TOOLS',
+  title: 'Disclaimer',
   description: 'Important information about the accuracy, limitations, and intended use of OLD TOOLS\'s free browser-based tools.',
   alternates: { canonical: '/disclaimer' },
 };

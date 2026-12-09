@@ -3,9 +3,9 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Free Percentage Calculator Online — OLD TOOLS',
-  description: 'Calculate percentages, percentage increase/decrease, and what percent one number is of another — free, instant, no sign-up.',
-  keywords: 'percentage calculator, percent calculator, percentage increase calculator, percentage decrease calculator, discount calculator, what percent of',
+  title: 'Percentage & Discount Calculator — % Off, Sale Price, Increase',
+  description: 'Calculate percentages, discounts, sale prices, and percentage increase or decrease. Find the price after a discount or the discount % from two prices.',
+  keywords: 'percentage calculator, discount percentage calculator, how to calculate discount percentage, sale price calculator, percentage increase calculator, percentage decrease calculator, what percent of',
   alternates: { canonical: '/tools/percentage-calculator' },
 }
 

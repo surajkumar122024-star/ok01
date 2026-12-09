@@ -3,7 +3,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Free Invoice Generator Online — Download as PDF — OLD TOOLS',
+  title: 'Free Invoice Generator Online — Download as PDF',
   description: 'Create a professional invoice with your business details, line items, and tax, and download it as a PDF. Free, no sign-up, no watermark.',
   keywords: 'invoice generator, free invoice generator, create invoice online, invoice maker, invoice template free, download invoice pdf',
   alternates: { canonical: '/tools/invoice-generator' },

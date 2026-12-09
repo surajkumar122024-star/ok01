@@ -3,8 +3,8 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'URL Slug Generator Online — SEO Friendly',
-  description: 'Convert any text or title into a clean, SEO-friendly URL slug instantly. Free and private.',
+  title: 'URL Slug Generator — Text to SEO-Friendly Slug (Free)',
+  description: 'Turn any title into a clean URL slug. Remove stop words, set a max length, and choose hyphen or underscore. Free and private.',
   keywords: 'url slug generator online, convert text to slug, seo friendly url generator, generate slug from title free',
   alternates: { canonical: '/tools/slug-generator' },
 }

@@ -5,13 +5,14 @@ import { ToolContentSection } from "@/components/ToolContentSection"
 import { toolContent } from "@/data/toolContent"
 import { ToolPageGlow } from "@/components/ToolPageGlow"
 
-type Mode = 'of' | 'is-what-percent' | 'change' | 'add-subtract'
+type Mode = 'of' | 'is-what-percent' | 'change' | 'add-subtract' | 'discount'
 
 const modes: { id: Mode; label: string }[] = [
   { id: 'of', label: 'X% of Y' },
   { id: 'is-what-percent', label: 'X is what % of Y' },
   { id: 'change', label: '% Increase / Decrease' },
   { id: 'add-subtract', label: 'Add / Subtract %' },
+  { id: 'discount', label: 'Discount / Sale Price' },
 ]
 
 export default function PercentageCalculatorClient() {
@@ -33,6 +34,29 @@ export default function PercentageCalculatorClient() {
   const [valueD, setValueD] = useState('')
   const [percentD, setPercentD] = useState('')
   const [opD, setOpD] = useState<'add' | 'subtract'>('add')
+
+  // Mode 5: discount
+  const [discSub, setDiscSub] = useState<'price' | 'percent'>('price')
+  const [discOriginal, setDiscOriginal] = useState('')
+  const [discPercent, setDiscPercent] = useState('')
+  const [discSale, setDiscSale] = useState('')
+
+  const resultE = useMemo(() => {
+    const o = parseFloat(discOriginal)
+    if (isNaN(o) || o < 0) return null
+    if (discSub === 'price') {
+      const p = parseFloat(discPercent)
+      if (isNaN(p)) return null
+      if (p < 0 || p > 100) return { error: 'Enter a discount between 0% and 100%.' }
+      const sale = o * (1 - p / 100)
+      return { sale, save: o - sale, percent: p }
+    }
+    const sale = parseFloat(discSale)
+    if (isNaN(sale) || sale < 0) return null
+    if (o === 0) return null
+    if (sale > o) return { error: 'The sale price is higher than the original price, so this is a price increase. Use the % Increase / Decrease tab.' }
+    return { sale, save: o - sale, percent: ((o - sale) / o) * 100 }
+  }, [discSub, discOriginal, discPercent, discSale])
 
   const resultA = useMemo(() => {
     const p = parseFloat(percentA)
@@ -207,6 +231,59 @@ export default function PercentageCalculatorClient() {
               {resultD !== null && (
                 <div className="text-center py-4">
                   <p className="text-3xl font-bold text-primary">{format(resultD)}</p>
+                </div>
+              )}
+            </>
+          )}
+
+          {mode === 'discount' && (
+            <>
+              <div className="flex justify-center gap-2 flex-wrap">
+                <button
+                  onClick={() => setDiscSub('price')}
+                  className={`px-4 py-1.5 rounded-lg text-sm font-medium transition ${discSub === 'price' ? 'bg-primary text-primary-foreground' : 'bg-muted/40 hover:bg-muted'}`}
+                >
+                  Find the sale price
+                </button>
+                <button
+                  onClick={() => setDiscSub('percent')}
+                  className={`px-4 py-1.5 rounded-lg text-sm font-medium transition ${discSub === 'percent' ? 'bg-primary text-primary-foreground' : 'bg-muted/40 hover:bg-muted'}`}
+                >
+                  Find the discount %
+                </button>
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="space-y-1.5">
+                  <label htmlFor="disc-original" className="text-sm font-semibold text-muted-foreground">Original price</label>
+                  <input id="disc-original" type="number" value={discOriginal} onChange={(e) => setDiscOriginal(e.target.value)} placeholder="1500" className={inputClass} />
+                </div>
+                {discSub === 'price' ? (
+                  <div className="space-y-1.5">
+                    <label htmlFor="disc-percent" className="text-sm font-semibold text-muted-foreground">Discount %</label>
+                    <input id="disc-percent" type="number" value={discPercent} onChange={(e) => setDiscPercent(e.target.value)} placeholder="20" className={inputClass} />
+                  </div>
+                ) : (
+                  <div className="space-y-1.5">
+                    <label htmlFor="disc-sale" className="text-sm font-semibold text-muted-foreground">Sale price</label>
+                    <input id="disc-sale" type="number" value={discSale} onChange={(e) => setDiscSale(e.target.value)} placeholder="1200" className={inputClass} />
+                  </div>
+                )}
+              </div>
+              {resultE && 'error' in resultE && (
+                <p className="text-center text-sm text-amber-600 dark:text-amber-400">{resultE.error}</p>
+              )}
+              {resultE && !('error' in resultE) && (
+                <div className="grid grid-cols-2 gap-4 text-center py-2">
+                  <div>
+                    <p className="text-sm text-muted-foreground">{discSub === 'price' ? 'You pay' : 'Discount'}</p>
+                    <p className="text-3xl font-bold text-primary">
+                      {discSub === 'price' ? format(resultE.sale) : `${format(resultE.percent)}%`}
+                    </p>
+                  </div>
+                  <div>
+                    <p className="text-sm text-muted-foreground">You save</p>
+                    <p className="text-3xl font-bold text-green-600 dark:text-green-400">{format(resultE.save)}</p>
+                  </div>
                 </div>
               )}
             </>

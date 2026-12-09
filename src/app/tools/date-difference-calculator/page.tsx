@@ -3,7 +3,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Free Date Difference Calculator Online — OLD TOOLS',
+  title: 'Free Date Difference Calculator Online',
   description: 'Calculate the exact number of days, weeks, months, and years between two dates. Free, instant, no sign-up.',
   keywords: 'date difference calculator, days between dates, date calculator, how many days between two dates, time between dates',
   alternates: { canonical: '/tools/date-difference-calculator' },
