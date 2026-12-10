@@ -361,10 +361,10 @@ const tools = [
   color: "bg-cyan-600"
 },
   {
-  name: "Aadhaar Photo Maker",
+  name: "Aadhaar Photo Help + 35×45 mm Maker",
   slug: "aadhaar-photo",
   category: "document-photos",
-  description: "Create a 3.5cm x 4.5cm Aadhaar enrollment photo instantly. Free & private.",
+  description: "How the Aadhaar photo update works, plus a free 35×45 mm photo maker. Private.",
   icon: FileImage,
   color: "bg-teal-600"
 },
@@ -503,7 +503,7 @@ const categoryInfo: Record<string, { title: string; description: string }> = {
   'format-converters': { title: 'Format Converters', description: 'Move between JPG, PNG, WebP, HEIC, and SVG without losing quality.' },
   'video-tools': { title: 'Video Tools', description: 'Compress, convert, and turn videos into GIFs — right in your browser.' },
   'pdf-utilities': { title: 'PDF Utilities', description: 'Merge, split, and convert PDFs to and from images, all in your browser.' },
-  'document-photos': { title: 'Document Photos', description: 'Aadhaar, PAN, Passport, Visa, and exam photos sized to official specs.' },
+  'document-photos': { title: 'Document Photos', description: 'Passport, PAN, visa, and exam photos resized to published form specs.' },
   'text-tools': { title: 'Text Tools', description: 'Word counter, case converter, text repeater, text to speech, and more.' },
   'developer-tools': { title: 'Developer Tools', description: 'Base64, JSON formatter, hash generator, UUID, QR codes, and more.' },
   'calculators': { title: 'Calculators', description: 'Age, EMI, GST, percentage, interest, date, and unit conversions.' },

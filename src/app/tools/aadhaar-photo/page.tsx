@@ -4,12 +4,12 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Aadhaar Card Photo Maker — Free & Private',
-  description: 'Create an Aadhaar card size photo online for free. Crop and resize to the standard 3.5cm × 4.5cm size instantly in your browser. No upload, 100% private.',
-  keywords: 'aadhaar photo size, aadhaar card photo maker, aadhaar photo online, aadhaar enrollment photo, 3.5x4.5 photo size',
+  title: 'Aadhaar Photo Update: Online or In Person? + 35×45 mm Maker',
+  description: 'Aadhaar photos are captured live at a centre, not uploaded. Learn how the update works, and crop a 35×45 mm photo for other forms in your browser.',
+  keywords: 'aadhaar photo update, change photo in aadhaar card, aadhaar photo online, aadhar card edit online, 35x45 mm photo',
   openGraph: {
-    title: 'Aadhaar Card Photo Maker — Free & Private',
-    description: 'Create an Aadhaar card size photo online for free, instantly in your browser.',
+    title: 'Aadhaar Photo Update: Online or In Person? + 35×45 mm Maker',
+    description: 'How the Aadhaar photo update works, plus a free 35×45 mm photo maker that runs in your browser.',
     type: 'website',
   },
   alternates: { canonical: '/tools/aadhaar-photo' },

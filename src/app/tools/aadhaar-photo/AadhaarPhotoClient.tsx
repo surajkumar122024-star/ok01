@@ -5,20 +5,20 @@ import DocumentPhotoClient from "@/components/DocumentPhotoClient";
 export default function AadhaarPhotoClient() {
   return (
     <DocumentPhotoClient
-      toolTitle="Aadhaar Card Photo Maker"
-      toolDescription="Crop and resize your photo to the standard 3.5cm × 4.5cm Aadhaar enrollment/update size. No upload, 100% private."
+      toolTitle="Aadhaar Photo: Can You Update It Online? + 35×45 mm Photo Maker"
+      toolDescription="An Aadhaar photo is captured live at an Aadhaar centre, so you do not upload one. If another form asks for a 35 × 45 mm (3.5 × 4.5 cm) photo, crop and resize it here. Everything runs in your browser."
       widthMM={35}
       heightMM={45}
       dpi={300}
       maxSizeKB={100}
-      bgHint="Use a recent, clear frontal photo with a plain background for Aadhaar enrollment or update forms."
-      fileNamePrefix="aadhaar_photo"
+      bgHint="For forms that ask for a 35 × 45 mm photo: use a recent, clear photo facing the camera, with a plain light background."
+      fileNamePrefix="photo_35x45mm"
       contentSlug="aadhaar-photo"
-      aboutText="UIDAI's Aadhaar enrollment and correction forms specify a 3.5cm × 4.5cm colour photograph with a plain light background and a clear, forward-facing view of the applicant's face. Photo studios often charge for a single print in this exact size, but you can crop your own photo to the correct proportions here and download a print-ready file in seconds."
+      aboutText="Published guides say an Aadhaar photo update cannot be done online: the photo is captured live by an operator at an Aadhaar Seva Kendra or enrolment centre, and you do not bring or upload a photo. This page also includes a general 35 × 45 mm photo maker, which is a common size on other Indian forms. Always follow the size stated on the form you are filling in."
       faqs={[
-        { q: 'Can I use this photo for both new enrollment and Aadhaar update?', a: 'Yes, the same 3.5×4.5cm specification applies to both new Aadhaar enrollment and to update/correction forms submitted at an Aadhaar Seva Kendra.' },
-        { q: 'What background works best?', a: 'A plain white or light-coloured wall works best. Avoid patterns, shadows, or other people in the frame, since enrollment centres may reject photos with a busy background.' },
-        { q: 'Can I print this at home?', a: 'Yes — download the photo and print it at any photo printing shop or home printer capable of passport-size photo paper; just confirm the output size matches 3.5×4.5cm before cutting.' },
+        { q: 'Can I upload a new photo to my Aadhaar online?', a: 'According to published guides, no. Photo changes are treated as a biometric update and are done in person, where the centre captures your photo live. Check uidai.gov.in for the current process.' },
+        { q: 'Do I need to carry a photo to an Aadhaar centre?', a: 'Guides say no, because the operator takes the photo on the spot.' },
+        { q: 'What is this tool for, then?', a: 'It crops and resizes a photo to 35 × 45 mm (3.5 × 4.5 cm), a size some other forms ask for. Use the size written on your own form.' },
       ]}
     />
   );

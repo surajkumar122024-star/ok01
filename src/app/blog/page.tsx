@@ -193,8 +193,8 @@ const blogs = [
   },
   {
     slug: 'aadhaar-card-photo-size-guide',
-    title: 'Aadhaar Card Photo Size Guide (3.5×4.5cm)',
-    description: 'The exact Aadhaar enrollment and update photo specification, common rejection reasons, and how to crop your own photo correctly.',
+    title: 'How to Change Your Aadhaar Photo: Online or In Person?',
+    description: 'Aadhaar photos cannot be updated online. How the in-person update works and what you can change online.',
     date: 'July 20, 2026',
   },
   {

@@ -79,7 +79,7 @@ const categories = [
   },
   {
     name: 'Document Photos',
-    description: 'Aadhaar, PAN, Passport, Visa, and exam photos sized to official specs.',
+    description: 'Passport, PAN, visa, and exam photos resized to published form specs.',
     icon: FileImage,
     href: '/tools#document-photos',
     gradient: 'from-indigo-600 to-blue-700',

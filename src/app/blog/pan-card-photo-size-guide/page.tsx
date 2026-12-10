@@ -142,8 +142,8 @@ export default function PanPhotoArticle() {
               <p className="text-muted-foreground">No, cropping and resizing happen entirely in your browser — nothing is uploaded to a server.</p>
             </div>
             <div>
-              <p className="font-semibold">Can I use the same photo for both PAN and Aadhaar applications?</p>
-              <p className="text-muted-foreground">The same source photo works for both, but each needs to be cropped to its own specific size — 2.5×3.5cm for PAN and 3.5×4.5cm for Aadhaar — since the proportions differ.</p>
+              <p className="font-semibold">Do I upload a photo for Aadhaar the way I do for PAN?</p>
+              <p className="text-muted-foreground">No. An Aadhaar photo is captured live at an Aadhaar centre, so there is no photo file to prepare for it.</p>
             </div>
             <div>
               <p className="font-semibold">What if my PAN application is for a minor?</p>
@@ -153,7 +153,7 @@ export default function PanPhotoArticle() {
 
           <h2 className="text-2xl font-bold mt-8">Related Tools</h2>
           <ul className="list-disc pl-6 space-y-2">
-            <li><Link href="/tools/aadhaar-photo" className="text-primary hover:underline">Aadhaar Card Photo Maker</Link> — the correct 3.5×4.5cm size for Aadhaar applications.</li>
+            <li><Link href="/tools/exam-photo" className="text-primary hover:underline">Exam Photo Resizer</Link> — IBPS and SSC photo, signature and thumb sizes.</li>
             <li><Link href="/tools/signature-resizer" className="text-primary hover:underline">Signature Resizer</Link> — resize a scanned signature to match form upload requirements.</li>
             <li><Link href="/tools/image-cropper" className="text-primary hover:underline">Image Cropper</Link> — freeform cropping for any other document photo needs.</li>
           </ul>

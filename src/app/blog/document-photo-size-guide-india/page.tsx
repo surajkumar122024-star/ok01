@@ -59,7 +59,7 @@ export default function DocumentPhotoGuideIndia() {
         <div className="prose prose-neutral dark:prose-invert max-w-none space-y-6 text-base leading-relaxed">
 
           <p>
-            Almost every Indian government or institutional form — Aadhaar updates, PAN applications,
+            Almost every Indian government or institutional form — PAN applications,
             passport renewals, visa forms, competitive exams, even bank KYC — asks for a photo in its
             own exact size and file-size limit. Get it wrong, and the portal either rejects the upload
             outright or silently stretches your photo into something that looks noticeably off. This
@@ -81,9 +81,9 @@ export default function DocumentPhotoGuideIndia() {
               <tbody className="text-muted-foreground">
                 <tr className="border-b border-border">
                   <td className="p-3 font-medium text-foreground">Aadhaar Card</td>
-                  <td className="p-3">3.5cm × 4.5cm</td>
-                  <td className="p-3">Varies by portal</td>
-                  <td className="p-3"><Link href="/tools/aadhaar-photo" className="text-primary underline underline-offset-2">Aadhaar Photo Maker</Link></td>
+                  <td className="p-3">No photo upload (captured live at the centre)</td>
+                  <td className="p-3">Not applicable</td>
+                  <td className="p-3"><Link href="/blog/aadhaar-card-photo-size-guide" className="text-primary underline underline-offset-2">Aadhaar photo guide</Link></td>
                 </tr>
                 <tr className="border-b border-border">
                   <td className="p-3 font-medium text-foreground">PAN Card</td>
@@ -119,7 +119,7 @@ export default function DocumentPhotoGuideIndia() {
             </table>
           </div>
           <p className="text-sm text-muted-foreground">
-            File-size caps for Aadhaar, PAN, and passport portals change more often than the pixel
+            File-size caps for PAN and passport portals change more often than the pixel
             dimensions do, and vary by which specific form or update request you&apos;re filing — always
             confirm the current limit stated on your form before submitting.
           </p>
@@ -129,8 +129,8 @@ export default function DocumentPhotoGuideIndia() {
             Each document serves a different purpose, and the photo requirement reflects that. Passport
             and visa photos follow international biometric standards designed for automated facial
             recognition at border checkpoints, which is why face-framing (roughly 70-80% of the frame)
-            matters so precisely for those two. Aadhaar and PAN photos are sized for small printed ID
-            cards, so the dimensions are driven by physical card layout rather than biometric matching.
+            matters so precisely for those two. PAN photos are sized for a small printed ID
+            card, so the dimensions are driven by physical card layout rather than biometric matching.
             Exam and signature specs are the strictest on file size, not dimensions — they exist so
             application portals handling thousands of simultaneous uploads on deadline day don&apos;t buckle
             under the load.
@@ -148,7 +148,7 @@ export default function DocumentPhotoGuideIndia() {
 
           <h2 id="mistakes" className="text-2xl font-bold mt-8">Mistakes That Get Applications Rejected</h2>
           <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Using one photo for every document</strong> — a passport-cropped photo uploaded to an Aadhaar form (or vice versa) often gets stretched or rejected, since the aspect ratios differ.</li>
+            <li><strong>Using one photo for every document</strong> — a passport-cropped photo uploaded to a PAN form (or vice versa) often gets stretched or rejected, since the aspect ratios differ.</li>
             <li><strong>Ignoring the file-size cap</strong> — exam and signature portals in particular reject files above their stated KB limit outright, even if the pixel dimensions are correct.</li>
             <li><strong>Smiling where a neutral expression is required</strong> — passport and visa photos specifically ask for neutral expression, not a smile.</li>
             <li><strong>An outdated photo</strong> — passport and visa photos should typically be recent, closely resembling your current appearance.</li>
@@ -177,8 +177,8 @@ export default function DocumentPhotoGuideIndia() {
           <h2 id="faq" className="text-2xl font-bold mt-8">Frequently Asked Questions</h2>
           <div className="space-y-4">
             <div>
-              <p className="font-semibold">Can I use the same photo for Aadhaar and PAN applications?</p>
-              <p className="text-muted-foreground">The aspect ratios are close but not identical (3.5×4.5cm vs 2.5×3.5cm), so it&apos;s best to crop each one separately using its specific tool rather than reusing one crop for both.</p>
+              <p className="font-semibold">Do I need a photo file for Aadhaar?</p>
+              <p className="text-muted-foreground">No. Published guides say an Aadhaar photo is captured live at an Aadhaar centre and cannot be uploaded online. For other forms, crop each photo separately to the size that form states.</p>
             </div>
             <div>
               <p className="font-semibold">Do these tools upload my photo to a server?</p>

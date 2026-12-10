@@ -156,7 +156,7 @@ export default function PassportPhotoArticle() {
           <h2 className="text-2xl font-bold mt-8">Related Tools</h2>
           <ul className="list-disc pl-6 space-y-2">
             <li><Link href="/tools/visa-photo" className="text-primary hover:underline">Visa Photo Maker</Link> — 2×2 inch square sizing for US-format visa applications.</li>
-            <li><Link href="/tools/aadhaar-photo" className="text-primary hover:underline">Aadhaar Card Photo Maker</Link> — the correct 3.5×4.5cm size for Aadhaar applications.</li>
+            <li><Link href="/tools/exam-photo" className="text-primary hover:underline">Exam Photo Resizer</Link> — IBPS and SSC photo, signature and thumb sizes.</li>
             <li><Link href="/tools/image-cropper" className="text-primary hover:underline">Image Cropper</Link> — freeform cropping for any other document photo needs.</li>
           </ul>
 

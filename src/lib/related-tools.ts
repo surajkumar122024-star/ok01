@@ -45,7 +45,7 @@ const ALL_TOOLS: Record<string, { name: string; description: string }> = {
   'image-size-checker': { name: 'Image Size Checker', description: 'Check image dimensions, file size, aspect ratio & social media fit.' },
   'passport-photo': { name: 'Passport Photo Maker', description: 'Create a passport-size (35×45mm) photo instantly. Free & private.' },
   'visa-photo': { name: 'Visa Photo Maker', description: 'Create a 2x2 inch (51x51mm) visa photo instantly. Free & private.' },
-  'aadhaar-photo': { name: 'Aadhaar Photo Maker', description: 'Create a 3.5cm x 4.5cm Aadhaar enrollment photo instantly. Free & private.' },
+  'aadhaar-photo': { name: 'Aadhaar Photo Help + 35×45 mm Maker', description: 'How the Aadhaar photo update works, plus a free 35×45 mm photo maker.' },
   'pan-photo': { name: 'PAN Card Photo Maker', description: 'Create a 2.5cm x 3.5cm PAN card photo instantly. Free & private.' },
   'exam-photo': { name: 'Exam Photo Resizer', description: 'Resize photo, signature, thumb and declaration to IBPS and SSC limits. Free & private.' },
   'signature-resizer': { name: 'Signature Resizer', description: 'Resize signature to 140x60px for exam and application forms. Free & private.' },
