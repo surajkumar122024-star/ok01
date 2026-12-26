@@ -298,7 +298,7 @@ export default function Home() {
             </span>
             <h2 className="text-3xl md:text-4xl font-bold">See The Tool Before You Use It</h2>
             <p className="text-muted-foreground max-w-xl mx-auto">
-              Real interface previews for each tool, so you know exactly what you&apos;re getting before clicking in.
+              A quick preview of what each tool does before you open it.
             </p>
           </div>
 
@@ -322,7 +322,7 @@ export default function Home() {
                 title: 'Exam Photo Resizer',
                 desc: 'Resize your photo to common exam-form dimensions; always check the official notification.',
                 badge: 'Made for Indian Forms',
-                image: '/preview-exam-photo.jpg',
+                image: '/card-exam-photo-v2.jpg',
                 href: '/tools/exam-photo',
               },
             ].map((card, i) => (
@@ -350,22 +350,6 @@ export default function Home() {
               </Link>
             ))}
           </div>
-
-          <figure className="max-w-4xl mx-auto mt-10">
-            <Link href="/tools/compressor" className="block rounded-2xl overflow-hidden border hover:border-primary/40 transition-colors">
-              <img
-                src="/showcase-compressor.jpg"
-                alt="Image Compressor showing original and compressed file sizes"
-                width={1244}
-                height={700}
-                className="w-full h-auto"
-                loading="lazy"
-              />
-            </Link>
-            <figcaption className="text-sm text-muted-foreground text-center mt-3">
-              Image Compressor at 20% quality: 23.41 KB down to 8.49 KB.
-            </figcaption>
-          </figure>
         </div>
       </section>
 
