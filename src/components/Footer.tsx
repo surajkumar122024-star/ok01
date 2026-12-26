@@ -21,10 +21,9 @@ const toolCategories = [
 ];
 
 const latestBlogs = [
-  { name: 'How to Compress Images Without Losing Quality', slug: 'how-to-compress-images' },
+  { name: 'How to Compress Images and Keep Them Sharp', slug: 'how-to-compress-images' },
   { name: 'JPG vs PNG vs WebP — Which Format Should You Use?', slug: 'jpg-vs-png-vs-webp' },
   { name: 'How to Convert HEIC to JPG', slug: 'how-to-convert-heic-to-jpg' },
-  { name: 'Perfect Image Sizes for Every Social Media Platform', slug: 'resize-images-for-social-media' },
 ];
 
 export const Footer = () => {

@@ -752,7 +752,7 @@ const baseToolContent: Record<string, ToolContentData> = {
     faqs: [
       { q: "What's the difference between rotate and flip?", a: "Rotating turns the whole image around a center point like a clock hand, while flipping mirrors the image horizontally or vertically without changing its angle." },
       { q: "Will this fix a photo that looks rotated only in some apps?", a: "That's usually caused by EXIF orientation metadata being read differently by different apps; rotating and re-saving here fixes the inconsistency everywhere." },
-      { q: "Does rotating reduce image quality?", a: "No, rotation in 90-degree steps simply repositions pixels without any quality loss." },
+      { q: "Does rotating reduce image quality?", a: "Rotating in 90-degree steps does not resample pixels, but saving again as JPG can re-compress the image slightly." },
       { q: "Can I rotate by a custom angle, like 15 degrees?", a: "This tool focuses on quick 90-degree rotations and flips; for arbitrary angle rotation, a dedicated photo editor would be needed." },
       { q: "Why does my photo look correctly rotated in Photos but sideways on a website?", a: "This is a classic EXIF orientation metadata inconsistency; different apps read that rotation flag differently, and re-saving through this tool fixes it permanently in the pixel data." },
       { q: "Can I rotate a PDF page instead of an image?", a: "This tool works with image files; for PDF page rotation, the PDF Split and Merge tools handle page-level document operations." },
@@ -1596,7 +1596,7 @@ const baseToolContent: Record<string, ToolContentData> = {
     overview: [
       "Optical Character Recognition (OCR) reads the shapes of letters and words in an image and converts them into actual, selectable, editable text — turning a photo of a page, a screenshot of a chat, or a scanned document into text you can copy, search, or edit directly.",
       "This tool runs OCR entirely inside your browser using a WebAssembly build of the open-source Tesseract engine — the same underlying technology used by many commercial OCR products. Your image is never uploaded to a server; the recognition happens locally on your device, and only a one-time language data file is downloaded to enable that language's recognition.",
-      "Over 100 languages are supported, and results are generally strongest on clear, well-lit, reasonably high-resolution images with standard printed or typed text. Handwriting, very low-resolution photos, or heavily stylized fonts will produce less reliable results, which is a limitation of OCR technology generally, not specific to this tool.",
+      "10 languages are supported, and results are generally strongest on clear, well-lit, reasonably high-resolution images with standard printed or typed text. Handwriting, very low-resolution photos, or heavily stylized fonts will produce less reliable results, which is a limitation of OCR technology generally, not specific to this tool.",
     ],
     steps: [
       { title: "Upload an image", description: "Drag and drop or select a photo, screenshot, or scanned image containing text." },
@@ -1620,7 +1620,7 @@ const baseToolContent: Record<string, ToolContentData> = {
       { q: "Is my image uploaded to a server?", a: "No — the OCR recognition runs entirely in your browser using WebAssembly. Only a one-time language data file is downloaded; your image itself is never sent anywhere." },
       { q: "Why is the extracted text inaccurate for my image?", a: "OCR accuracy depends heavily on image quality — blurry, low-resolution, poorly lit, or handwritten text all reduce accuracy. Try a clearer, higher-resolution image, and confirm you selected the correct language." },
       { q: "Can this read handwriting?", a: "It can sometimes recognize very neat handwriting, but OCR generally performs much better on printed or typed text than on handwriting, which is a limitation of the underlying technology rather than this specific tool." },
-      { q: "Which languages are supported?", a: "Over 100 languages are supported. Select the matching language from the dropdown before extracting for the most accurate results." },
+      { q: "Which languages are supported?", a: "10 languages are supported. Select the matching language from the dropdown before extracting for the most accurate results." },
       { q: "How long does extraction take?", a: "It depends on image size and your device's processing speed — typically a few seconds for a single page of text, plus a one-time language data download the first time you use a given language." },
       { q: "Can I extract text from a PDF?", a: "This tool accepts image files directly. For a PDF, first convert a page to an image using the PDF to Image tool, then run that image through this tool." },
     ],

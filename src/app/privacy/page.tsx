@@ -11,7 +11,7 @@ export default function PrivacyPage() {
   return (
     <main className="max-w-3xl mx-auto px-6 py-16 text-muted-foreground">
       <h1 className="text-4xl font-bold mb-2 text-foreground">Privacy Policy</h1>
-      <p className="text-sm text-muted-foreground mb-10">Last Updated: November 26, 2026</p>
+      <p className="text-sm text-muted-foreground mb-10">Last Updated: December 26, 2026</p>
 
       <section className="mb-8">
         <h2 className="text-2xl font-semibold mb-3 text-foreground">1. Introduction</h2>
@@ -67,7 +67,17 @@ export default function PrivacyPage() {
           technologies to deliver, measure, and personalize advertising where permitted. Ad personalization
           and data use are subject to your consent choices and applicable regional requirements.
         </p>
-       
+        <p className="leading-relaxed mb-3">
+          Third-party vendors, including Google, use cookies to serve ads based on your previous visits
+          to this website or other websites. Google&apos;s advertising cookies enable it and its partners
+          to serve ads based on your visits to this site and/or other sites on the Internet.
+        </p>
+        <p className="leading-relaxed mb-3">
+          You may opt out of personalized advertising in{' '}
+          <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" className="text-primary underline">Google Ads Settings</a>,
+          or opt out of some third-party vendors&apos; cookies at{' '}
+          <a href="https://www.aboutads.info/choices" target="_blank" rel="noopener noreferrer" className="text-primary underline">aboutads.info</a>.
+        </p>
           <p className="leading-relaxed">
   For more information on how Google uses data from sites that use its services, please visit{' '}
   <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80">

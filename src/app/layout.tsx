@@ -22,7 +22,6 @@ export const metadata: Metadata = {
     title: 'OLD TOOLS — Free Online Image Tools',
     description: 'Explore free online tools for images, PDFs, video, text, documents and everyday file tasks. Clear guides help you choose and use each tool.',
     type: 'website',
-    url: 'https://oldtools.online',
   },
 };
 

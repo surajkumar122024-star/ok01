@@ -52,54 +52,15 @@ const tools = [
 ]
 
 const blogPosts = [
-  // Existing articles
-  'how-to-convert-png-to-jpg',
-  'how-to-convert-jpg-to-png',
-  'how-to-convert-pdf-to-image',
-  'how-to-convert-image-to-pdf',
   'how-to-compress-images',
   'jpg-vs-png-vs-webp',
-  'resize-images-for-social-media',
-  'how-to-add-watermark-to-image',
-  // New articles
-  'color-picker-guide-for-designers',
   'how-to-convert-heic-to-jpg',
-  'image-cropper-complete-guide',
-  'how-to-rotate-images-online',
-  'image-size-checker-guide',
-  'how-to-merge-pdf-files',
-  'how-to-split-pdf-pages',
-  'image-resizer-complete-guide',
-  'slug-generator-for-seo',
-  'how-to-convert-svg-to-png',
-  'webp-converter-complete-guide',
-  'word-counter-for-writers',
-  'youtube-thumbnail-downloader-guide',
-  // Newly added guides
-  'age-and-date-calculators',
-  'free-invoice-for-freelancers',
-  'percentage-calculator-guide',
-  'aadhaar-card-photo-size-guide',
-  'pan-card-photo-size-guide',
-  'passport-photo-size-guide',
-  'visa-photo-size-guide',
-  'exam-photo-size-guide',
-  'signature-resizer-guide',
-  'image-collage-maker-guide',
-  'document-photo-size-guide-india',
-  'image-format-converter-guide',
-  'qr-code-generator-guide',
-  'barcode-generator-guide',
-  'how-to-convert-heic-to-pdf',
-  'money-calculators-emi-gst-interest',
-  // New tool guides (Sept 2026)
-  'image-to-text-ocr-guide',
-  'how-to-convert-mov-to-mp4',
+  'how-to-convert-png-to-jpg',
+  'how-to-convert-image-to-pdf',
   'how-to-compress-pdf-files',
+  'how-to-merge-pdf-files',
   'how-to-convert-pdf-to-word',
-  'text-to-speech-guide',
-  'how-to-compress-video-files',
-  'how-to-convert-video-to-gif',
+  'image-to-text-ocr-guide',
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

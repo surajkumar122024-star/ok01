@@ -5,7 +5,7 @@ import { Shield, Zap, Globe, Lock } from 'lucide-react';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
 
 export const metadata: Metadata = {
-  title: 'About OLD TOOLS – Privacy-First Browser-Based Tools',
+  title: { absolute: 'About OLD TOOLS – Privacy-First Browser-Based Tools' },
   description: `OLD TOOLS is an independently built suite of ${TOOL_COUNT_LABEL} free image, PDF, and text tools that run entirely in your browser.`,
   alternates: { canonical: '/about' },
 };

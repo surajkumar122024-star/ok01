@@ -39,6 +39,12 @@ export const metadata: Metadata = {
   title: 'OLD TOOLS — Free Browser-Based Image, PDF & Text Tools',
   description: `OLD TOOLS offers ${TOOL_COUNT_LABEL} free online tools for image compression, format conversion, PDF utilities, video, text, documents, and everyday tasks. Explore practical browser-based tools and clear usage guides. No sign-up required.`,
   alternates: { canonical: '/' },
+  openGraph: {
+    title: 'OLD TOOLS — Free Browser-Based Image, PDF & Text Tools',
+    description: 'Free browser-based tools for images, PDFs, video, text and documents.',
+    type: 'website',
+    url: 'https://oldtools.online',
+  },
 };
 
 const stats = [
@@ -58,7 +64,7 @@ const categories = [
   },
   {
     name: 'Format Converters',
-    description: 'Move between JPG, PNG, WebP, HEIC, and SVG without losing quality.',
+    description: 'Move between JPG, PNG, WebP, HEIC, and SVG in your browser.',
     icon: Layers,
     href: '/tools#format-converters',
     gradient: 'from-sky-500 to-cyan-600',
@@ -168,7 +174,7 @@ const tools = [
 
 const featuredPosts = [
   {
-    title: 'How to Compress Images Without Losing Quality',
+    title: 'How to Compress Images and Keep Them Sharp',
     slug: 'how-to-compress-images',
     excerpt: 'A practical walkthrough of quality settings, formats, and when compression actually helps.',
   },
@@ -183,11 +189,6 @@ const featuredPosts = [
     excerpt: "Why iPhone photos won't open everywhere, and how to fix it in seconds.",
   },
   {
-    title: 'How to Resize Images for Social Media',
-    slug: 'resize-images-for-social-media',
-    excerpt: 'Exact pixel dimensions for Instagram, Facebook, LinkedIn, and more.',
-  },
-  {
     title: 'How to Convert Images to PDF Online',
     slug: 'how-to-convert-image-to-pdf',
     excerpt: 'Combine photos and scans into one properly ordered PDF, right in your browser.',
@@ -196,11 +197,6 @@ const featuredPosts = [
     title: 'How to Convert PNG to JPG Online',
     slug: 'how-to-convert-png-to-jpg',
     excerpt: 'Shrink PNG files by switching to JPG, with no upload and no quality surprises.',
-  },
-  {
-    title: 'How to Convert PDF to Image Online',
-    slug: 'how-to-convert-pdf-to-image',
-    excerpt: 'Turn every PDF page into a high-quality PNG, instantly and privately.',
   },
   {
     title: 'How to Merge PDF Files',

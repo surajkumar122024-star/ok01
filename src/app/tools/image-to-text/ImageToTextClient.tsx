@@ -111,7 +111,7 @@ export default function ImageToTextClient() {
   return (
     <ImageToolLayout
       title="Image to Text Converter (OCR)"
-      description="Extract text from any image, photo, or screenshot instantly in your browser. No upload, 100+ languages supported."
+      description="Extract text from any image, photo, or screenshot instantly in your browser. No upload, 10 languages supported."
       content={<ToolContentSection data={toolContent["image-to-text"]} />}
     >
       <div className="space-y-6">

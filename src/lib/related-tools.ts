@@ -13,7 +13,7 @@ const ALL_TOOLS: Record<string, { name: string; description: string }> = {
   'webp-converter': { name: 'WebP Converter', description: 'Convert JPG & PNG to WebP for faster web performance.' },
   'pdf-to-image': { name: 'PDF to Image', description: 'Convert each PDF page to high-quality PNG images instantly.' },
   'image-cropper': { name: 'Image Cropper', description: 'Crop images with precision, free & private.' },
-  'image-to-text': { name: 'Image to Text (OCR)', description: 'Extract text from any image or screenshot instantly. 100+ languages.' },
+  'image-to-text': { name: 'Image to Text (OCR)', description: 'Extract text from any image or screenshot instantly. 10 languages.' },
   'image-watermark': { name: 'Image Watermark', description: 'Add text or logo watermarks to images, free & private.' },
   'svg-to-png': { name: 'SVG to PNG', description: 'Convert SVG files to high-quality PNG instantly.' },
   'image-converter': { name: 'Image Format Converter', description: 'Convert between JPG, PNG, WebP, GIF, BMP, and ICO — all in one tool.' },

@@ -108,7 +108,7 @@ const tools = [
   name: "Image to Text (OCR)",
   slug: "image-to-text",
   category: "image-tools",
-  description: "Extract text from any image or screenshot instantly. 100+ languages.",
+  description: "Extract text from any image or screenshot instantly. 10 languages.",
   icon: FileImage,
   color: "bg-cyan-700"
 },
@@ -500,7 +500,7 @@ const tools = [
 
 const categoryInfo: Record<string, { title: string; description: string }> = {
   'image-tools': { title: 'Image Tools', description: 'Compress, resize, crop, rotate, watermark, and pick colors from any photo.' },
-  'format-converters': { title: 'Format Converters', description: 'Move between JPG, PNG, WebP, HEIC, and SVG without losing quality.' },
+  'format-converters': { title: 'Format Converters', description: 'Move between JPG, PNG, WebP, HEIC, and SVG in your browser.' },
   'video-tools': { title: 'Video Tools', description: 'Compress, convert, and turn videos into GIFs — right in your browser.' },
   'pdf-utilities': { title: 'PDF Utilities', description: 'Merge, split, and convert PDFs to and from images, all in your browser.' },
   'document-photos': { title: 'Document Photos', description: 'Passport, PAN, visa, and exam photos resized to published form specs.' },

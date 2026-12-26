@@ -130,7 +130,7 @@ export default function CompressorClient() {
   return (
     <ImageToolLayout
       title="Image Compressor"
-      description="Reduce image file size without losing quality. Completely browser-side processing."
+      description="Reduce image file size with adjustable quality. Completely browser-side processing."
       content={<ToolContentSection data={toolContent["compressor"]} />}
     >
       <div className="space-y-6">
