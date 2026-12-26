@@ -1,6 +1,9 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [{ source: '/tools/png-to-jpg', destination: '/tools/image-converter', permanent: true }];
+  },
   /* config options here */
   typescript: {
     ignoreBuildErrors: true,

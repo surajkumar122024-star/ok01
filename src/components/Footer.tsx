@@ -8,7 +8,6 @@ const popularTools = [
   { name: 'Image Compressor', slug: 'compressor' },
   { name: 'Image Resizer', slug: 'resizer' },
   { name: 'JPG to PNG', slug: 'jpg-to-png' },
-  { name: 'PNG to JPG', slug: 'png-to-jpg' },
   { name: 'Image to PDF', slug: 'image-to-pdf' },
   { name: 'WebP Converter', slug: 'webp-converter' },
 ];
@@ -125,6 +124,7 @@ export const Footer = () => {
               <li><Link href="/blog" className="text-sm text-muted-foreground hover:text-primary transition-colors">Blog</Link></li>
               <li><Link href="/contact" className="text-sm text-muted-foreground hover:text-primary transition-colors">Contact</Link></li>
               <li><Link href="/privacy" className="text-sm text-muted-foreground hover:text-primary transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/cookie-policy" className="text-sm text-muted-foreground hover:text-primary transition-colors">Cookie Policy</Link></li>
               <li><Link href="/terms" className="text-sm text-muted-foreground hover:text-primary transition-colors">Terms of Service</Link></li>
               <li><Link href="/disclaimer" className="text-sm text-muted-foreground hover:text-primary transition-colors">Disclaimer</Link></li>
             </ul>

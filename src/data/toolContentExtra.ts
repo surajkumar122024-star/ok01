@@ -412,7 +412,6 @@ export const extraToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Video Compressor", slug: "video-compressor" },
-      { name: "Video to GIF", slug: "video-to-gif" },
       { name: "Image Converter", slug: "image-converter" },
     ],
   },

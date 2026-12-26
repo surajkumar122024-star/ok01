@@ -63,15 +63,7 @@ const tools = [
     icon: ImageIcon,
     color: "bg-indigo-500"
   },
-  {
-    name: "PNG to JPG",
-    slug: "png-to-jpg",
-  category: "format-converters",
-    description: "Fast conversion from PNG to high-quality JPG with size optimization.",
-    icon: ImageIcon,
-    color: "bg-sky-500"
-  }
-  ,
+  
 {
   name: "Image to PDF",
   slug: "image-to-pdf",
@@ -96,14 +88,7 @@ const tools = [
   icon: FileImage,
   color: "bg-orange-500"
 },
-  {
-  name: "Image Cropper",
-  slug: "image-cropper",
-  category: "image-tools",
-  description: "Crop images with precision, free & private.",
-  icon: FileImage,
-  color: "bg-violet-500"
-},
+  
 {
   name: "Image to Text (OCR)",
   slug: "image-to-text",
@@ -136,14 +121,7 @@ const tools = [
   icon: ArrowLeftRight,
   color: "bg-violet-500"
 },
-  {
-  name: "Image Rotate & Flip",
-  slug: "image-rotate",
-  category: "image-tools",
-  description: "Rotate or flip images instantly, free & private.",
-  icon: RotateCcw,
-  color: "bg-teal-500"
-},
+  
   {
   name: "HEIC to JPG",
   slug: "heic-to-jpg",
@@ -424,14 +402,7 @@ const tools = [
     icon: FileVideo,
     color: "bg-pink-600"
   },
-  {
-    name: "Video to GIF Converter",
-    slug: "video-to-gif",
-  category: "video-tools",
-    description: "Trim a clip and turn it into a high-quality animated GIF. Free & private.",
-    icon: Film,
-    color: "bg-violet-600"
-  },
+  
   {
     name: "UUID Generator",
     slug: "uuid-generator",

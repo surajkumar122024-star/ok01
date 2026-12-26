@@ -194,7 +194,6 @@ export default function HowToConvertHeicToJpgArticle() {
           <ul className="list-disc pl-6 space-y-2">
             <li><Link href="/tools/heic-to-jpg" className="text-primary hover:underline">How to Convert HEIC to PDF</Link> — combine several HEIC photos into one PDF instead of separate JPGs.</li>
             <li><Link href="/tools/resizer" className="text-primary hover:underline">Image Resizer</Link> — resize your converted JPG images to the perfect dimensions.</li>
-            <li><Link href="/tools/image-cropper" className="text-primary hover:underline">Image Cropper</Link> — crop photos precisely before or after conversion.</li>
             <li><Link href="/tools/webp-converter" className="text-primary hover:underline">WebP Converter</Link> — convert images to the modern WebP format for faster web loading.</li>
             <li><Link href="/tools/image-size-checker" className="text-primary hover:underline">Image Size Checker</Link> — verify image dimensions and file size instantly.</li>
           </ul>

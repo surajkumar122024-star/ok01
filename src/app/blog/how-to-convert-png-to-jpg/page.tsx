@@ -253,10 +253,10 @@ export default function PngToJpgArticle() {
           <div className="mt-10 p-6 bg-primary/10 rounded-2xl text-center space-y-3">
             <p className="font-bold text-lg">Ready to convert your PNG files?</p>
             <Link
-              href="/tools/png-to-jpg"
+              href="/tools/image-converter"
               className="inline-block px-6 py-3 bg-primary text-primary-foreground rounded-xl font-semibold hover:opacity-90 transition"
             >
-              Try PNG to JPG Converter Free →
+              Open the Image Converter →
             </Link>
           </div>
 

@@ -138,7 +138,6 @@ export default function ImageToTextGuideArticle() {
           <h2 className="text-2xl font-bold mt-8">Related Tools</h2>
           <ul className="list-disc pl-6 space-y-2">
             <li><Link href="/tools/pdf-to-word" className="text-primary hover:underline">PDF to Word Converter</Link> — extract text from a PDF instead of an image.</li>
-            <li><Link href="/tools/image-cropper" className="text-primary hover:underline">Image Cropper</Link> — crop an image tightly before running OCR.</li>
             <li><Link href="/tools/word-counter" className="text-primary hover:underline">Word Counter</Link> — count words in your extracted text.</li>
             <li><Link href="/tools/case-converter" className="text-primary hover:underline">Case Converter</Link> — clean up the case of extracted text.</li>
           </ul>

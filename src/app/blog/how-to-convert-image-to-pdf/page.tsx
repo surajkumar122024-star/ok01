@@ -118,9 +118,7 @@ export default function ImageToPdfArticle() {
             If you&apos;re combining a batch of photos where some are portrait and some are landscape,
             expect the resulting PDF pages to vary in shape to match — this is normal and matches how
             most PDF viewers and printers handle mixed-orientation documents. If you&apos;d prefer every
-            page to look uniform, rotate any sideways photos first using the{' '}
-            <Link href="/tools/image-rotate" className="text-primary underline underline-offset-2">Image Rotate &amp; Flip</Link>{' '}
-            tool before uploading them here.
+            page to look uniform, rotate any sideways photos in your phone’s gallery app before uploading them here.
           </p>
 
           <h2 id="privacy" className="text-2xl font-bold mt-8">Is It Safe to Convert Images to PDF Online?</h2>
@@ -142,9 +140,7 @@ export default function ImageToPdfArticle() {
             visible around the edges.
           </p>
           <p>
-            If a photographed page comes out sideways, straighten it with the{' '}
-            <Link href="/tools/image-rotate" className="text-primary underline underline-offset-2">Image Rotate &amp; Flip</Link>{' '}
-            tool before adding it to your PDF batch — it&apos;s much faster to fix orientation per-photo
+            If a photographed page comes out sideways, straighten it in your phone’s gallery app before adding it to your PDF batch — it&apos;s much faster to fix orientation per-photo
             beforehand than to regenerate the whole document afterward.
           </p>
 
@@ -226,7 +222,6 @@ export default function ImageToPdfArticle() {
           <ul className="list-disc pl-6 space-y-2">
             <li><Link href="/tools/pdf-merge" className="text-primary hover:underline">PDF Merge</Link> — combine multiple existing PDFs into one document.</li>
             <li><Link href="/tools/pdf-to-image" className="text-primary hover:underline">PDF to Image</Link> — go the other direction, converting PDF pages back to images.</li>
-            <li><Link href="/tools/image-rotate" className="text-primary hover:underline">Image Rotate &amp; Flip</Link> — fix sideways photos before combining them into a PDF.</li>
             <li><Link href="/tools/compressor" className="text-primary hover:underline">Image Compressor</Link> — shrink oversized source photos before converting for a smaller final PDF.</li>
           </ul>
 

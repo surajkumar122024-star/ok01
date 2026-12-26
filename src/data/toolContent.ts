@@ -264,7 +264,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Video Compressor", slug: "video-compressor" },
-      { name: "Video to GIF", slug: "video-to-gif" },
     ],
   },
 
@@ -331,7 +330,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "MOV to MP4", slug: "mov-to-mp4" },
-      { name: "Video to GIF", slug: "video-to-gif" },
       { name: "Image Compressor", slug: "compressor" },
     ],
   },
@@ -377,7 +375,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     relatedTools: [
       { name: "Image Resizer", slug: "resizer" },
       { name: "JPG to PNG", slug: "jpg-to-png" },
-      { name: "PNG to JPG", slug: "png-to-jpg" },
       { name: "Image Size Checker", slug: "image-size-checker" },
     ],
   },
@@ -423,7 +420,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Image Compressor", slug: "compressor" },
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Image Size Checker", slug: "image-size-checker" },
       { name: "YouTube Thumbnail Converter", slug: "youtube-thumbnail-converter" },
     ],
@@ -469,7 +465,6 @@ const baseToolContent: Record<string, ToolContentData> = {
       { q: "When should I NOT bother converting to PNG?", a: "If your image will only ever be viewed or shared as a regular photo without editing or needing transparency, staying in JPG avoids unnecessarily larger file sizes with no real benefit." },
     ],
     relatedTools: [
-      { name: "PNG to JPG", slug: "png-to-jpg" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "WebP Converter", slug: "webp-converter" },
       { name: "SVG to PNG", slug: "svg-to-png" },
@@ -614,7 +609,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     relatedTools: [
       { name: "Image Compressor", slug: "compressor" },
       { name: "JPG to PNG", slug: "jpg-to-png" },
-      { name: "PNG to JPG", slug: "png-to-jpg" },
       { name: "SVG to PNG", slug: "svg-to-png" },
       { name: "Image Format Converter", slug: "image-converter" },
     ],
@@ -712,7 +706,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Image Resizer", slug: "resizer" },
-      { name: "Image Rotate & Flip", slug: "image-rotate" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "YouTube Thumbnail Converter", slug: "youtube-thumbnail-converter" },
       { name: "Image to Text (OCR)", slug: "image-to-text" },
@@ -759,7 +752,6 @@ const baseToolContent: Record<string, ToolContentData> = {
       { q: "Should I rotate all my images to the same orientation before a print project?", a: "Many print services and photo book platforms work more smoothly when uploaded images share a consistent orientation, so rotating problem images upfront can save layout headaches later." },
     ],
     relatedTools: [
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Image Resizer", slug: "resizer" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "PDF to Image", slug: "pdf-to-image" },
@@ -808,7 +800,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     relatedTools: [
       { name: "Image Compressor", slug: "compressor" },
       { name: "Image Resizer", slug: "resizer" },
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Color Picker", slug: "color-picker" },
     ],
   },
@@ -996,7 +987,6 @@ const baseToolContent: Record<string, ToolContentData> = {
       { q: "Do thumbnail best practices differ between content categories?", a: "Yes, viewer expectations and effective visual patterns vary meaningfully between niches like gaming, education, or vlogging, so it's worth studying successful thumbnails specifically within your own content category." },
     ],
     relatedTools: [
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Image Resizer", slug: "resizer" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "Image Watermark", slug: "image-watermark" },
@@ -1626,7 +1616,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "PDF to Image", slug: "pdf-to-image" },
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Word Counter", slug: "word-counter" },
       { name: "Character Counter", slug: "character-counter" },
     ],
@@ -1837,7 +1826,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     relatedTools: [
       { name: "Image Resizer", slug: "resizer" },
       { name: "Image Compressor", slug: "compressor" },
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Passport Size Photo Maker", slug: "passport-photo" },
     ],
   },
@@ -2111,7 +2099,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     relatedTools: [
       { name: "Visa Photo Maker", slug: "visa-photo" },
       { name: "Aadhaar Card Photo Maker", slug: "aadhaar-photo" },
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Image Size Checker", slug: "image-size-checker" },
     ],
   },
@@ -2158,7 +2145,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     relatedTools: [
       { name: "Passport Size Photo Maker", slug: "passport-photo" },
       { name: "Aadhaar Card Photo Maker", slug: "aadhaar-photo" },
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Image Size Checker", slug: "image-size-checker" },
     ],
   },
@@ -2285,7 +2271,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Image Resizer", slug: "resizer" },
-      { name: "Image Cropper", slug: "image-cropper" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "Image to PDF", slug: "image-to-pdf" },
     ],

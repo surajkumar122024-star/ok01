@@ -40,9 +40,7 @@ export const toolCategories: ToolCategory[] = [
     items: [
       { name: "Image Compressor", href: "/tools/compressor", icon: Minimize2 },
       { name: "Image Resizer", href: "/tools/resizer", icon: Maximize2 },
-      { name: "Image Cropper", href: "/tools/image-cropper", icon: Crop },
       { name: "Image to Text (OCR)", href: "/tools/image-to-text", icon: ScanText },
-      { name: "Rotate & Flip", href: "/tools/image-rotate", icon: RotateCw },
       { name: "Image Watermark", href: "/tools/image-watermark", icon: Droplet },
       { name: "Size Checker", href: "/tools/image-size-checker", icon: Ruler },
       { name: "Color Picker", href: "/tools/color-picker", icon: Palette },
@@ -53,7 +51,6 @@ export const toolCategories: ToolCategory[] = [
     title: "Convert Formats",
     items: [
       { name: "JPG to PNG", href: "/tools/jpg-to-png", icon: RefreshCw },
-      { name: "PNG to JPG", href: "/tools/png-to-jpg", icon: RefreshCw },
       { name: "WebP Converter", href: "/tools/webp-converter", icon: RefreshCw },
       { name: "HEIC to JPG", href: "/tools/heic-to-jpg", icon: RefreshCw },
       { name: "SVG to PNG", href: "/tools/svg-to-png", icon: RefreshCw },
@@ -134,7 +131,6 @@ export const toolCategories: ToolCategory[] = [
     items: [
       { name: "Video Compressor", href: "/tools/video-compressor", icon: Video },
       { name: "MOV to MP4", href: "/tools/mov-to-mp4", icon: FileVideo },
-      { name: "Video to GIF", href: "/tools/video-to-gif", icon: Film },
     ],
   },
 ];

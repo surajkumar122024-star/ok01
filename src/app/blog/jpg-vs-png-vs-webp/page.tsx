@@ -145,7 +145,7 @@ export default function JpgVsPngVsWebpArticle() {
           </p>
           <ul className="list-disc pl-6 space-y-2">
             <li><Link href="/tools/jpg-to-png" className="text-primary underline underline-offset-2">JPG to PNG</Link> — for lossless editing or when a tool specifically requires PNG.</li>
-            <li><Link href="/tools/png-to-jpg" className="text-primary underline underline-offset-2">PNG to JPG</Link> — to shrink oversized screenshots and graphics.</li>
+            <li><Link href="/tools/image-converter" className="text-primary underline underline-offset-2">Image Converter</Link> — to shrink oversized screenshots and graphics.</li>
             <li><Link href="/tools/webp-converter" className="text-primary underline underline-offset-2">WebP Converter</Link> — to prepare any JPG or PNG for faster website loading.</li>
           </ul>
 

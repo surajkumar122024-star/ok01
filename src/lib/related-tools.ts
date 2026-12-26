@@ -8,16 +8,13 @@ const ALL_TOOLS: Record<string, { name: string; description: string }> = {
   'compressor': { name: 'Image Compressor', description: 'Reduce file size while keeping high quality. Supports JPEG and PNG.' },
   'resizer': { name: 'Image Resizer', description: 'Change dimensions with pixel-perfect accuracy. Maintain or change aspect ratios.' },
   'jpg-to-png': { name: 'JPG to PNG', description: 'Convert JPEGs to lossless PNG format instantly in your browser.' },
-  'png-to-jpg': { name: 'PNG to JPG', description: 'Fast conversion from PNG to high-quality JPG with size optimization.' },
   'image-to-pdf': { name: 'Image to PDF', description: 'Convert multiple images to a single PDF file instantly in your browser.' },
   'webp-converter': { name: 'WebP Converter', description: 'Convert JPG & PNG to WebP for faster web performance.' },
   'pdf-to-image': { name: 'PDF to Image', description: 'Convert each PDF page to high-quality PNG images instantly.' },
-  'image-cropper': { name: 'Image Cropper', description: 'Crop images with precision, free & private.' },
   'image-to-text': { name: 'Image to Text (OCR)', description: 'Extract text from any image or screenshot instantly. 10 languages.' },
   'image-watermark': { name: 'Image Watermark', description: 'Add text or logo watermarks to images, free & private.' },
   'svg-to-png': { name: 'SVG to PNG', description: 'Convert SVG files to high-quality PNG instantly.' },
   'image-converter': { name: 'Image Format Converter', description: 'Convert between JPG, PNG, WebP, GIF, BMP, and ICO — all in one tool.' },
-  'image-rotate': { name: 'Image Rotate & Flip', description: 'Rotate or flip images instantly, free & private.' },
   'heic-to-jpg': { name: 'HEIC to JPG', description: 'Convert iPhone HEIC photos to JPG instantly.' },
   'color-picker': { name: 'Color Picker', description: 'Pick colors from any image. Get HEX, RGB & HSL values.' },
   'youtube-thumbnail-converter': { name: 'YouTube Thumbnail Converter', description: 'Convert and center-crop any image into a perfect 16:9 ratio (1280x720) for YouTube.' },
@@ -53,7 +50,6 @@ const ALL_TOOLS: Record<string, { name: string; description: string }> = {
   'image-collage': { name: 'Image Collage Maker', description: 'Combine multiple photos into one grid collage. Bulk upload, custom layout. Free & private.' },
   'video-compressor': { name: 'Video Compressor', description: 'Shrink MP4, MOV, WebM and MKV files right in your browser. No upload, no waiting room.' },
   'mov-to-mp4': { name: 'MOV to MP4 Converter', description: 'Convert iPhone/QuickTime MOV videos to universally-playable MP4. Free & private.' },
-  'video-to-gif': { name: 'Video to GIF Converter', description: 'Trim a clip and turn it into a high-quality animated GIF. Free & private.' },
   'uuid-generator': { name: 'UUID Generator', description: 'Generate random UUID v4 values, bulk up to 50 at once. Free & private.' },
   'timestamp-converter': { name: 'Timestamp Converter', description: 'Convert Unix timestamps to dates and back, instantly. Free & private.' },
   'hash-generator': { name: 'Hash Generator', description: 'Generate SHA-1, SHA-256, SHA-384 & SHA-512 hashes from text or files.' },
@@ -67,9 +63,9 @@ const ALL_TOOLS: Record<string, { name: string; description: string }> = {
 // Fine-grained subgroups — each tool can appear in more than one group.
 const SUBGROUPS: string[][] = [
   // Image editing
-  ['compressor', 'resizer', 'image-cropper', 'image-rotate', 'image-watermark', 'image-collage', 'image-size-checker', 'color-picker'],
+  ['compressor', 'resizer', 'image-watermark', 'image-collage', 'image-size-checker', 'color-picker'],
   // Image format conversion
-  ['jpg-to-png', 'png-to-jpg', 'webp-converter', 'image-converter', 'heic-to-jpg', 'svg-to-png', 'image-to-pdf', 'image-to-base64'],
+  ['jpg-to-png', 'webp-converter', 'image-converter', 'heic-to-jpg', 'svg-to-png', 'image-to-pdf', 'image-to-base64'],
   // Image content extraction
   ['image-to-text', 'image-to-base64', 'image-to-pdf', 'youtube-thumbnail-converter'],
   // PDF tools
@@ -77,7 +73,7 @@ const SUBGROUPS: string[][] = [
   // Document / ID photo makers
   ['passport-photo', 'visa-photo', 'aadhaar-photo', 'pan-photo', 'exam-photo', 'signature-resizer'],
   // Video tools
-  ['video-compressor', 'mov-to-mp4', 'video-to-gif'],
+  ['video-compressor', 'mov-to-mp4'],
   // Text & writing tools
   ['word-counter', 'case-converter', 'character-counter', 'text-repeater', 'text-to-speech', 'ai-content-detector', 'lorem-ipsum-generator', 'slug-generator'],
   // Calculators
