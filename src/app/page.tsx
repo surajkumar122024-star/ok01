@@ -308,15 +308,15 @@ export default function Home() {
                 title: 'Image Compressor',
                 desc: 'Drag, compress, download — all in-browser, no upload to any server.',
                 badge: '100% Client-Side',
-                image: '/preview-compressor.png',
+                image: '/card-compressor.jpg',
                 href: '/tools/compressor',
               },
               {
-                title: 'PDF Compressor',
-                desc: 'Shrink PDF file size while keeping text and image quality intact.',
+                title: 'JPG to PNG Converter',
+                desc: 'Convert JPG images to PNG right in your browser, with no upload.',
                 badge: 'Free · No Signup',
-                image: '/preview-pdf-compressor.png',
-                href: '/tools/pdf-compressor',
+                image: '/card-jpg-to-png.jpg',
+                href: '/tools/jpg-to-png',
               },
               {
                 title: 'Exam Photo Resizer',
@@ -350,6 +350,22 @@ export default function Home() {
               </Link>
             ))}
           </div>
+
+          <figure className="max-w-4xl mx-auto mt-10">
+            <Link href="/tools/compressor" className="block rounded-2xl overflow-hidden border hover:border-primary/40 transition-colors">
+              <img
+                src="/showcase-compressor.jpg"
+                alt="Image Compressor showing original and compressed file sizes"
+                width={1244}
+                height={700}
+                className="w-full h-auto"
+                loading="lazy"
+              />
+            </Link>
+            <figcaption className="text-sm text-muted-foreground text-center mt-3">
+              Image Compressor at 20% quality: 23.41 KB down to 8.49 KB.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
