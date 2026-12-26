@@ -308,14 +308,14 @@ export default function Home() {
                 title: 'Image Compressor',
                 desc: 'Drag, compress, download — all in-browser, no upload to any server.',
                 badge: '100% Client-Side',
-                image: '/card-compressor.jpg',
+                image: '/card-compressor-v2.jpg',
                 href: '/tools/compressor',
               },
               {
                 title: 'JPG to PNG Converter',
                 desc: 'Convert JPG images to PNG right in your browser, with no upload.',
                 badge: 'Free · No Signup',
-                image: '/card-jpg-to-png.jpg',
+                image: '/card-jpg-to-png-v2.jpg',
                 href: '/tools/jpg-to-png',
               },
               {
