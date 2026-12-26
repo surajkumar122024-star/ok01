@@ -144,7 +144,7 @@ export default function JpgVsPngVsWebpArticle() {
             plan an entire workflow around:
           </p>
           <ul className="list-disc pl-6 space-y-2">
-            <li><Link href="/tools/jpg-to-png" className="text-primary underline underline-offset-2">JPG to PNG</Link> — for lossless editing or when a tool specifically requires PNG.</li>
+            <li><Link href="/tools/image-converter" className="text-primary underline underline-offset-2">Image Converter</Link> — for lossless editing or when a tool specifically requires PNG.</li>
             <li><Link href="/tools/image-converter" className="text-primary underline underline-offset-2">Image Converter</Link> — to shrink oversized screenshots and graphics.</li>
             <li><Link href="/tools/webp-converter" className="text-primary underline underline-offset-2">WebP Converter</Link> — to prepare any JPG or PNG for faster website loading.</li>
           </ul>
@@ -188,7 +188,7 @@ export default function JpgVsPngVsWebpArticle() {
           <h2 className="text-2xl font-bold mt-8">Related Guides</h2>
           <ul className="list-disc pl-6 space-y-1 text-muted-foreground">
             <li><Link href="/blog/how-to-compress-images" className="text-primary underline underline-offset-2">How to Compress Images and Keep Them Sharp</Link></li>
-            <li><Link href="/tools/jpg-to-png" className="text-primary underline underline-offset-2">How to Convert JPG to PNG Online</Link></li>
+            <li><Link href="/tools/image-converter" className="text-primary underline underline-offset-2">Convert JPG to PNG with Image Converter</Link></li>
             <li><Link href="/blog/how-to-convert-png-to-jpg" className="text-primary underline underline-offset-2">How to Convert PNG to JPG Online</Link></li>
           </ul>
 

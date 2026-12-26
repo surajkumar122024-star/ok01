@@ -295,7 +295,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Video Compressor", slug: "video-compressor" },
-      { name: "MOV to MP4", slug: "mov-to-mp4" },
     ],
   },
 
@@ -329,7 +328,6 @@ const baseToolContent: Record<string, ToolContentData> = {
       { q: "Is there a file size limit?", a: "There's no hard limit, but very large files (roughly 250MB+) can be slow or run into memory limits on mobile devices — a desktop browser handles large files more reliably." },
     ],
     relatedTools: [
-      { name: "MOV to MP4", slug: "mov-to-mp4" },
       { name: "Image Compressor", slug: "compressor" },
     ],
   },
@@ -374,7 +372,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Image Resizer", slug: "resizer" },
-      { name: "JPG to PNG", slug: "jpg-to-png" },
       { name: "Image Size Checker", slug: "image-size-checker" },
     ],
   },
@@ -512,7 +509,6 @@ const baseToolContent: Record<string, ToolContentData> = {
       { q: "Should I delete my PNG after converting to JPG?", a: "No, keep the PNG as your editable master copy and generate JPG versions specifically for delivery contexts like a website or email where smaller size matters most." },
     ],
     relatedTools: [
-      { name: "JPG to PNG", slug: "jpg-to-png" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "WebP Converter", slug: "webp-converter" },
       { name: "Image Size Checker", slug: "image-size-checker" },
@@ -608,7 +604,6 @@ const baseToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Image Compressor", slug: "compressor" },
-      { name: "JPG to PNG", slug: "jpg-to-png" },
       { name: "SVG to PNG", slug: "svg-to-png" },
       { name: "Image Format Converter", slug: "image-converter" },
     ],
@@ -656,7 +651,6 @@ const baseToolContent: Record<string, ToolContentData> = {
       { q: "Does converting a Live Photo lose the video portion?", a: "This tool extracts and converts the still image specifically, which covers most compatibility needs like emailing or uploading; the separate video portion of a Live Photo isn't part of a standard JPG conversion." },
     ],
     relatedTools: [
-      { name: "JPG to PNG", slug: "jpg-to-png" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "Image Resizer", slug: "resizer" },
       { name: "WebP Converter", slug: "webp-converter" },
@@ -895,7 +889,6 @@ const baseToolContent: Record<string, ToolContentData> = {
       { name: "WebP Converter", slug: "webp-converter" },
       { name: "Image Compressor", slug: "compressor" },
       { name: "Color Picker", slug: "color-picker" },
-      { name: "JPG to PNG", slug: "jpg-to-png" },
       { name: "Image Format Converter", slug: "image-converter" },
     ],
   },

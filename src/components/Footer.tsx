@@ -7,7 +7,6 @@ import Image from 'next/image';
 const popularTools = [
   { name: 'Image Compressor', slug: 'compressor' },
   { name: 'Image Resizer', slug: 'resizer' },
-  { name: 'JPG to PNG', slug: 'jpg-to-png' },
   { name: 'Image to PDF', slug: 'image-to-pdf' },
   { name: 'WebP Converter', slug: 'webp-converter' },
 ];

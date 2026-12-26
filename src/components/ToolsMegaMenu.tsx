@@ -50,7 +50,6 @@ export const toolCategories: ToolCategory[] = [
   {
     title: "Convert Formats",
     items: [
-      { name: "JPG to PNG", href: "/tools/jpg-to-png", icon: RefreshCw },
       { name: "WebP Converter", href: "/tools/webp-converter", icon: RefreshCw },
       { name: "HEIC to JPG", href: "/tools/heic-to-jpg", icon: RefreshCw },
       { name: "SVG to PNG", href: "/tools/svg-to-png", icon: RefreshCw },
@@ -130,7 +129,6 @@ export const toolCategories: ToolCategory[] = [
     title: "Video Tools",
     items: [
       { name: "Video Compressor", href: "/tools/video-compressor", icon: Video },
-      { name: "MOV to MP4", href: "/tools/mov-to-mp4", icon: FileVideo },
     ],
   },
 ];

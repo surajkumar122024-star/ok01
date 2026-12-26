@@ -156,7 +156,7 @@ export default function ImageCompressorArticle() {
           <p>
             If you&apos;re not sure which format you&apos;re currently dealing with, or need to switch between
             them, the{' '}
-            <Link href="/tools/jpg-to-png" className="text-primary underline underline-offset-2">JPG to PNG</Link>{' '}
+            <Link href="/tools/image-converter" className="text-primary underline underline-offset-2">Image Converter</Link>{' '}
             and{' '}
             <Link href="/tools/image-converter" className="text-primary underline underline-offset-2">Image Converter</Link>{' '}
             converters handle that conversion before you compress.

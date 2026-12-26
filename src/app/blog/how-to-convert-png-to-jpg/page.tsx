@@ -238,7 +238,7 @@ export default function PngToJpgArticle() {
             <h2 className="text-2xl font-bold mb-4">Related Guides</h2>
             <ul className="list-disc pl-6 space-y-2">
               <li>
-                <Link href="/tools/jpg-to-png">JPG to PNG Conversion Guide</Link>
+                <Link href="/tools/image-converter">Image Converter</Link>
               </li>
               <li>
                 <Link href="/blog/jpg-vs-png-vs-webp">JPG vs PNG vs WebP — Which Format to Use?</Link>

@@ -107,7 +107,7 @@ export default function ImageToPdfArticle() {
             Mixing formats in the same batch is fine — you might combine a few JPG photos with a PNG
             screenshot in one PDF, and each page converts correctly regardless of its original format.
             If you need to switch a source image&apos;s format first, the{' '}
-            <Link href="/tools/jpg-to-png" className="text-primary underline underline-offset-2">JPG to PNG</Link>{' '}
+            <Link href="/tools/image-converter" className="text-primary underline underline-offset-2">Image Converter</Link>{' '}
             and{' '}
             <Link href="/tools/webp-converter" className="text-primary underline underline-offset-2">WebP Converter</Link>{' '}
             tools handle that conversion before you build your PDF.

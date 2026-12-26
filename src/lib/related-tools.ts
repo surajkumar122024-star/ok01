@@ -7,7 +7,6 @@ export type RelatedToolProps = { name: string; href: string; description: string
 const ALL_TOOLS: Record<string, { name: string; description: string }> = {
   'compressor': { name: 'Image Compressor', description: 'Reduce file size while keeping high quality. Supports JPEG and PNG.' },
   'resizer': { name: 'Image Resizer', description: 'Change dimensions with pixel-perfect accuracy. Maintain or change aspect ratios.' },
-  'jpg-to-png': { name: 'JPG to PNG', description: 'Convert JPEGs to lossless PNG format instantly in your browser.' },
   'image-to-pdf': { name: 'Image to PDF', description: 'Convert multiple images to a single PDF file instantly in your browser.' },
   'webp-converter': { name: 'WebP Converter', description: 'Convert JPG & PNG to WebP for faster web performance.' },
   'pdf-to-image': { name: 'PDF to Image', description: 'Convert each PDF page to high-quality PNG images instantly.' },
@@ -49,7 +48,6 @@ const ALL_TOOLS: Record<string, { name: string; description: string }> = {
   'unit-converter': { name: 'Unit Converter', description: 'Convert length, weight, temperature, area, volume, speed and more instantly. Free & private.' },
   'image-collage': { name: 'Image Collage Maker', description: 'Combine multiple photos into one grid collage. Bulk upload, custom layout. Free & private.' },
   'video-compressor': { name: 'Video Compressor', description: 'Shrink MP4, MOV, WebM and MKV files right in your browser. No upload, no waiting room.' },
-  'mov-to-mp4': { name: 'MOV to MP4 Converter', description: 'Convert iPhone/QuickTime MOV videos to universally-playable MP4. Free & private.' },
   'uuid-generator': { name: 'UUID Generator', description: 'Generate random UUID v4 values, bulk up to 50 at once. Free & private.' },
   'timestamp-converter': { name: 'Timestamp Converter', description: 'Convert Unix timestamps to dates and back, instantly. Free & private.' },
   'hash-generator': { name: 'Hash Generator', description: 'Generate SHA-1, SHA-256, SHA-384 & SHA-512 hashes from text or files.' },
@@ -65,7 +63,7 @@ const SUBGROUPS: string[][] = [
   // Image editing
   ['compressor', 'resizer', 'image-watermark', 'image-collage', 'image-size-checker', 'color-picker'],
   // Image format conversion
-  ['jpg-to-png', 'webp-converter', 'image-converter', 'heic-to-jpg', 'svg-to-png', 'image-to-pdf', 'image-to-base64'],
+  ['webp-converter', 'image-converter', 'heic-to-jpg', 'svg-to-png', 'image-to-pdf', 'image-to-base64'],
   // Image content extraction
   ['image-to-text', 'image-to-base64', 'image-to-pdf', 'youtube-thumbnail-converter'],
   // PDF tools
@@ -73,7 +71,7 @@ const SUBGROUPS: string[][] = [
   // Document / ID photo makers
   ['passport-photo', 'visa-photo', 'aadhaar-photo', 'pan-photo', 'exam-photo', 'signature-resizer'],
   // Video tools
-  ['video-compressor', 'mov-to-mp4'],
+  ['video-compressor'],
   // Text & writing tools
   ['word-counter', 'case-converter', 'character-counter', 'text-repeater', 'text-to-speech', 'ai-content-detector', 'lorem-ipsum-generator', 'slug-generator'],
   // Calculators

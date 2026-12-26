@@ -5,7 +5,6 @@ const BASE_URL = 'https://oldtools.online'
 const tools = [
   'compressor',
   'resizer',
-  'jpg-to-png',
   'image-to-pdf',
   'webp-converter',
   'image-converter',
@@ -41,7 +40,6 @@ const tools = [
   'unit-converter',
   'image-collage',
   'video-compressor',
-  'mov-to-mp4',
   'text-to-speech',
   'pdf-compressor',
   'pdf-to-word',

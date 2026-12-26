@@ -39,7 +39,6 @@ export const extraToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Image Compressor", slug: "compressor" },
-      { name: "JPG to PNG", slug: "jpg-to-png" },
       { name: "WebP Converter", slug: "webp-converter" },
       { name: "Image Resizer", slug: "resizer" },
     ],
@@ -375,7 +374,6 @@ export const extraToolContent: Record<string, ToolContentData> = {
     ],
     relatedTools: [
       { name: "Video Compressor", slug: "video-compressor" },
-      { name: "MOV to MP4", slug: "mov-to-mp4" },
       { name: "Image Compressor", slug: "compressor" },
     ],
   },

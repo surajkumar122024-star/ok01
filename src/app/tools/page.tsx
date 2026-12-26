@@ -55,14 +55,7 @@ const tools = [
     icon: Maximize,
     color: "bg-cyan-500"
   },
-  {
-    name: "JPG to PNG",
-    slug: "jpg-to-png",
-  category: "format-converters",
-    description: "Convert JPEGs to lossless PNG format instantly in your browser.",
-    icon: ImageIcon,
-    color: "bg-indigo-500"
-  },
+  
   
 {
   name: "Image to PDF",
@@ -394,14 +387,7 @@ const tools = [
     icon: Video,
     color: "bg-rose-600"
   },
-  {
-    name: "MOV to MP4 Converter",
-    slug: "mov-to-mp4",
-  category: "video-tools",
-    description: "Convert iPhone/QuickTime MOV videos to universally-playable MP4. Free & private.",
-    icon: FileVideo,
-    color: "bg-pink-600"
-  },
+  
   
   {
     name: "UUID Generator",

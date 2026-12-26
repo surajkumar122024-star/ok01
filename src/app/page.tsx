@@ -312,11 +312,11 @@ export default function Home() {
                 href: '/tools/compressor',
               },
               {
-                title: 'JPG to PNG Converter',
-                desc: 'Convert JPG images to PNG right in your browser, with no upload.',
+                title: 'Image Converter',
+                desc: 'Convert JPG, PNG, WebP and more right in your browser, with no upload.',
                 badge: 'Free · No Signup',
                 image: '/card-jpg-to-png-v2.jpg',
-                href: '/tools/jpg-to-png',
+                href: '/tools/image-converter',
               },
               {
                 title: 'Exam Photo Resizer',
@@ -647,8 +647,8 @@ export default function Home() {
                 great for scalable logos, can&apos;t be pasted directly into most photo editors. WebP
                 loads faster on websites but isn&apos;t accepted by every upload form. Converting
                 between formats — through tools like{' '}
-                <Link href="/tools/jpg-to-png" className="text-primary underline underline-offset-2">
-                  JPG to PNG
+                <Link href="/tools/image-converter" className="text-primary underline underline-offset-2">
+                  Image Converter
                 </Link>
                 ,{' '}
                 <Link href="/tools/heic-to-jpg" className="text-primary underline underline-offset-2">
