@@ -5,7 +5,7 @@ import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
   title: 'Signature Resizer (140x60px) — Free & Private',
-  description: 'Resize your signature for exam or application forms online for free. Crop and resize to the common 140×60 pixel standard instantly in your browser. No upload, 100% private.',
+  description: 'Crop and resize your signature to 140×60 px for application forms, free in your browser. Nothing is uploaded.',
   keywords: 'signature resizer, signature size for exam, 140x60 signature, signature scan resize, signature photo size online',
   openGraph: {
     title: 'Signature Resizer (140x60px) — Free & Private',

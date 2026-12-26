@@ -5,7 +5,7 @@ import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
   title: 'Video Compressor — Reduce Video File Size Free',
-  description: 'Compress MP4, MOV, WebM and other video files online for free. Reduce file size while keeping good quality. 100% browser-based, no upload — your video never leaves your device.',
+  description: 'Compress MP4, MOV and WebM videos free in your browser. Your video is never uploaded.',
   keywords: 'video compressor, compress video online, reduce video size, mp4 compressor, free video compressor',
   openGraph: {
     title: 'Video Compressor — Reduce File Size Free',

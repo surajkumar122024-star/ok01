@@ -27,8 +27,8 @@ import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { MobileToolSearch } from '@/components/MobileToolSearch';
 
 export const metadata: Metadata = {
-  title: `All Tools — ${TOOL_COUNT_LABEL} Free Image, Video, PDF, Text & Document Tools`,
-  description: `Browse all ${TOOL_COUNT_LABEL} free tools on OLD TOOLS — image compression, resizing, format conversion, PDF tools, text utilities, calculators, and document photo makers. See each tool page for supported formats and file-handling details.`,
+  title: 'All Free Image, PDF, Video & Text Tools',
+  description: 'Browse free tools for image compression, format conversion, PDFs, text, calculators and document photos. No sign-up needed.',
   alternates: { canonical: '/tools' },
   openGraph: {
     title: 'All Tools — OLD TOOLS',

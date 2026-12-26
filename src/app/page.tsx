@@ -37,7 +37,7 @@ import { FaqSection } from '@/components/FaqSection';
 
 export const metadata: Metadata = {
   title: 'OLD TOOLS — Free Browser-Based Image, PDF & Text Tools',
-  description: `OLD TOOLS offers ${TOOL_COUNT_LABEL} free online tools for image compression, format conversion, PDF utilities, video, text, documents, and everyday tasks. Explore practical browser-based tools and clear usage guides. No sign-up required.`,
+  description: 'Free browser-based tools for images, PDFs, video, text and documents. Simple guides included and no sign-up needed.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'OLD TOOLS — Free Browser-Based Image, PDF & Text Tools',

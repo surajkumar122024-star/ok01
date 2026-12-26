@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'How to Compress Images and Keep Them Sharp (2026 Guide)',
-  description: 'A practical, in-depth guide to compressing JPG and PNG images online for free — how compression actually works, typical before/after examples, common mistakes, and answers to the questions people actually ask.',
+  title: 'How to Compress JPG and PNG Images',
+  description: 'How image compression works, how to shrink JPG and PNG files in your browser, and common mistakes to avoid.',
   keywords: 'image compressor, compress image online, reduce image size, free image compressor, jpg compressor, png compressor, lossy vs lossless compression',
   openGraph: {
     title: 'How to Compress Images and Keep Them Sharp (2026 Guide)',

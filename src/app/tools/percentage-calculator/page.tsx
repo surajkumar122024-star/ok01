@@ -3,7 +3,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata = {
-  title: 'Percentage & Discount Calculator — % Off, Sale Price, Increase',
+  title: 'Percentage & Discount Calculator',
   description: 'Calculate percentages, discounts, sale prices, and percentage increase or decrease. Find the price after a discount or the discount % from two prices.',
   keywords: 'percentage calculator, discount percentage calculator, how to calculate discount percentage, sale price calculator, percentage increase calculator, percentage decrease calculator, what percent of',
   alternates: { canonical: '/tools/percentage-calculator' },

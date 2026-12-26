@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Exam Photo, Signature & Thumb Resizer for IBPS & SSC — Free',
+  title: 'IBPS & SSC Exam Photo Resizer',
   description: 'Resize photo, signature, left thumb and handwritten declaration to IBPS and SSC pixel and KB limits. Runs in your browser, nothing is uploaded.',
   keywords: 'ibps photo size, ibps signature size, ssc signature size, exam photo resizer, handwritten declaration size, left thumb impression size',
   openGraph: {

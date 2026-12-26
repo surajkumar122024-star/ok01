@@ -4,7 +4,7 @@ import { RelatedTools } from '@/components/RelatedTools';
 import { getRelatedTools } from '@/lib/related-tools';
 
 export const metadata: Metadata = {
-  title: 'Aadhaar Photo Update: Online or In Person? + 35×45 mm Maker',
+  title: 'Aadhaar Photo Guide + 35×45 mm Maker',
   description: 'Aadhaar photos are captured live at a centre, not uploaded. Learn how the update works, and crop a 35×45 mm photo for other forms in your browser.',
   keywords: 'aadhaar photo update, change photo in aadhaar card, aadhaar photo online, aadhar card edit online, 35x45 mm photo',
   openGraph: {

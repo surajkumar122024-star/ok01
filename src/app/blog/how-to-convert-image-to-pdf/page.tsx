@@ -2,12 +2,12 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'How to Convert Images to PDF Online — Free & Private (2026 Guide)',
-  description: 'Combine JPG, PNG, or WebP images into a single PDF for free, right in your browser. Step-by-step guide, format tips, and answers to common questions about image-to-PDF conversion.',
+  title: 'How to Convert Images to PDF Free',
+  description: 'Combine JPG, PNG or WebP images into one PDF free in your browser, with step-by-step help and format tips.',
   keywords: 'convert image to pdf, jpg to pdf, png to pdf, combine images into pdf, free image to pdf converter',
   openGraph: {
     title: 'How to Convert Images to PDF Online — Free & Private (2026 Guide)',
-    description: 'Combine JPG, PNG, or WebP images into a single PDF for free, right in your browser. Step-by-step guide, format tips, and answers to common questions about image-to-PDF conversion.',
+    description: 'Combine JPG, PNG or WebP images into one PDF free in your browser, with step-by-step help and format tips.',
     url: '/blog/how-to-convert-image-to-pdf',
     type: 'article',
   },

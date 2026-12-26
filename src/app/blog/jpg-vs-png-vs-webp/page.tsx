@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'JPG vs PNG vs WebP — Which Format Should You Use? (2026 Guide)',
-  description: 'A practical comparison of JPG, PNG, and WebP — what each format actually does differently, typical file size examples, and a simple decision framework for choosing the right one.',
+  title: 'JPG vs PNG vs WebP: Which to Use?',
+  description: 'How JPG, PNG and WebP differ, typical file sizes, and a simple way to choose the right format.',
   keywords: 'JPG vs PNG vs WebP, image format comparison, which image format to use, best image format for web',
   openGraph: {
     title: 'JPG vs PNG vs WebP — Which Format Should You Use? (2026 Guide)',
