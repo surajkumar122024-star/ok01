@@ -322,7 +322,7 @@ export default function Home() {
                 title: 'Exam Photo Resizer',
                 desc: 'Resize your photo to common exam-form dimensions; always check the official notification.',
                 badge: 'Made for Indian Forms',
-                image: '/card-exam-photo-v2.jpg',
+                image: '/card-exam-photo-v3.jpg',
                 href: '/tools/exam-photo',
               },
             ].map((card, i) => (
