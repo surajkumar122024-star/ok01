@@ -57,7 +57,7 @@ const stats = [
 const categories = [
   {
     name: 'Image Tools',
-    description: 'Compress, resize, crop, rotate, watermark, and pick colors from any photo.',
+    description: 'Compress, resize, watermark, read text and pick colors from images.',
     icon: ImageIcon,
     href: '/tools#image-tools',
     gradient: 'from-blue-600 to-blue-800',
@@ -71,7 +71,7 @@ const categories = [
   },
   {
     name: 'Video Tools',
-    description: 'Compress, convert, and turn videos into GIFs — right in your browser.',
+    description: 'Compress videos right in your browser.',
     icon: Film,
     href: '/tools#video-tools',
     gradient: 'from-purple-600 to-indigo-700',
@@ -369,10 +369,10 @@ export default function Home() {
             {categories.map((cat, i) => (
               <Link key={cat.name} href={cat.href}>
                 <div
-                  className={`shine-card group h-full p-4 sm:p-6 bg-gradient-to-br ${cat.gradient} text-white border-2 border-white/10 transition-all duration-300 hover:border-white/60 hover:scale-[1.03] hover:shadow-2xl`}
+                  className={`shine-card group h-full rounded-2xl p-4 sm:p-5 bg-gradient-to-br ${cat.gradient} text-white border border-white/10 transition-all duration-200 hover:border-white/50 hover:-translate-y-1 hover:shadow-xl`}
                   style={{ animationDelay: `${i * 80}ms` }}
                 >
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-white/15 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3 sm:mb-5 group-hover:scale-110 group-hover:rotate-6 transition-transform duration-500">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-white/15 backdrop-blur-sm rounded-xl flex items-center justify-center mb-3 group-hover:scale-110 group-hover:rotate-6 transition-transform duration-500">
                     <cat.icon size={18} className="sm:hidden" />
                     <cat.icon size={22} className="hidden sm:block" />
                   </div>

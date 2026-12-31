@@ -7,7 +7,6 @@ import {
   RotateCcw, 
   Maximize, 
   Image as ImageIcon,
-  Zap,
   FileImage,
   Ruler,
   LayoutGrid,
@@ -21,7 +20,8 @@ import {
   Volume2,
   Code2,
   FileArchive,
-  FileType2
+  FileType2,
+  ScanText, Stamp, Pipette
 } from 'lucide-react';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { MobileToolSearch } from '@/components/MobileToolSearch';
@@ -44,7 +44,7 @@ const tools = [
     slug: "compressor",
   category: "image-tools",
     description: "Reduce file size while keeping high quality. Supports JPEG and PNG.",
-    icon: RotateCcw,
+    icon: FileArchive,
     color: "bg-blue-500"
   },
   {
@@ -87,7 +87,7 @@ const tools = [
   slug: "image-to-text",
   category: "image-tools",
   description: "Extract text from any image or screenshot instantly. 10 languages.",
-  icon: FileImage,
+  icon: ScanText,
   color: "bg-cyan-700"
 },
   {
@@ -95,7 +95,7 @@ const tools = [
   slug: "image-watermark",
   category: "image-tools",
   description: "Add text or logo watermarks to images, free & private.",
-  icon: FileImage,
+  icon: Stamp,
   color: "bg-pink-500"
 },
   {
@@ -128,7 +128,7 @@ const tools = [
   slug: "color-picker",
   category: "image-tools",
   description: "Pick colors from any image. Get HEX, RGB & HSL values.",
-  icon: FileImage,
+  icon: Pipette,
   color: "bg-rose-500"
 },
   {
@@ -312,7 +312,7 @@ const tools = [
   slug: "image-size-checker",
   category: "image-tools",
   description: "Check image dimensions, file size, aspect ratio & social media fit.",
-  icon: FileImage,
+  icon: Ruler,
   color: "bg-rose-500"
 },
   {
@@ -456,9 +456,9 @@ const tools = [
 ];
 
 const categoryInfo: Record<string, { title: string; description: string }> = {
-  'image-tools': { title: 'Image Tools', description: 'Compress, resize, crop, rotate, watermark, and pick colors from any photo.' },
+  'image-tools': { title: 'Image Tools', description: 'Compress, resize, watermark, read text and pick colors from images.' },
   'format-converters': { title: 'Format Converters', description: 'Move between JPG, PNG, WebP, HEIC, and SVG in your browser.' },
-  'video-tools': { title: 'Video Tools', description: 'Compress, convert, and turn videos into GIFs — right in your browser.' },
+  'video-tools': { title: 'Video Tools', description: 'Compress videos right in your browser.' },
   'pdf-utilities': { title: 'PDF Utilities', description: 'Merge, split, and convert PDFs to and from images, all in your browser.' },
   'document-photos': { title: 'Document Photos', description: 'Passport, PAN, visa, and exam photos resized to published form specs.' },
   'text-tools': { title: 'Text Tools', description: 'Word counter, case converter, text repeater, text to speech, and more.' },
@@ -484,7 +484,7 @@ export default function ToolsPage() {
           </div>
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight">All Tools</h1>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            {TOOL_COUNT_LABEL} free, browser-based tools for images, PDFs, documents, and text — zero uploads, zero latency, absolute privacy.
+            {TOOL_COUNT_LABEL} free, browser-based tools for images, PDFs, documents, and text — no sign-up needed.
           </p>
         </div>
 
@@ -501,31 +501,19 @@ export default function ToolsPage() {
               <h2 className="text-2xl md:text-3xl font-bold tracking-tight">{group.title}</h2>
               <p className="text-muted-foreground">{group.description}</p>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-8">
+            <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-5">
               {group.tools.map((tool) => (
-                <Link key={tool.slug} href={`/tools/${tool.slug}`}>
-                  <div className="group glass p-4 sm:p-8 rounded-2xl sm:rounded-3xl border transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 hover:-translate-y-2 flex flex-col h-full">
-                    <div className={`icon-shine w-10 h-10 sm:w-14 sm:h-14 ${tool.color} rounded-xl sm:rounded-2xl flex items-center justify-center text-white mb-3 sm:mb-8 group-hover:rotate-12 transition-transform`}>
-                      <tool.icon size={20} className="sm:hidden" />
-                      <tool.icon size={28} className="hidden sm:block" />
-                    </div>
-                    <h3 className="text-base sm:text-2xl font-bold mb-1.5 sm:mb-4">{tool.name}</h3>
-                    <p className="text-xs sm:text-base text-muted-foreground leading-snug sm:leading-relaxed flex-grow mb-3 sm:mb-8 line-clamp-3 sm:line-clamp-none">{tool.description}</p>
-                    <div className="inline-flex items-center justify-center h-11 sm:h-12 px-3 sm:px-6 rounded-lg sm:rounded-xl bg-primary text-primary-foreground font-semibold text-xs sm:text-base group-hover:scale-105 transition-all">
-                      Launch Tool <ArrowRight size={16} className="ml-1.5 sm:ml-2" />
-                    </div>
+                <Link key={tool.slug} href={`/tools/${tool.slug}`} className="group glass flex h-full flex-col gap-3 rounded-2xl border p-4 sm:p-5 transition-all duration-200 hover:-translate-y-1 hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10">
+                  <div className={`w-11 h-11 ${tool.color} rounded-xl flex items-center justify-center text-white`}>
+                    <tool.icon size={22} />
                   </div>
+                  <h3 className="text-base sm:text-lg font-bold">{tool.name}</h3>
+                  <p className="flex-grow text-xs sm:text-sm text-muted-foreground leading-relaxed line-clamp-3">{tool.description}</p>
+                  <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary group-hover:gap-2 transition-all">
+                    Open tool <ArrowRight size={15} />
+                  </span>
                 </Link>
               ))}
-              {i === grouped.length - 1 && (
-                <div className="p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-dashed flex flex-col items-center justify-center text-center opacity-60">
-                  <div className="w-10 h-10 sm:w-14 sm:h-14 bg-muted rounded-xl sm:rounded-2xl flex items-center justify-center text-muted-foreground mb-3 sm:mb-4">
-                    <Zap size={28} />
-                  </div>
-                  <h3 className="text-xl font-bold mb-2">More coming soon</h3>
-                  <p className="text-muted-foreground text-sm">We&apos;re constantly working on new professional tools.</p>
-                </div>
-              )}
             </div>
           </section>
         ))}
