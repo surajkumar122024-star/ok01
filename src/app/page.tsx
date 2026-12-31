@@ -218,9 +218,9 @@ export default function Home() {
             <span>{TOOL_COUNT_LABEL} free online tools for everyday tasks</span>
           </div>
           <h1 className="animate-in fade-in slide-in-from-bottom-4 duration-700 delay-150 fill-mode-both text-5xl md:text-7xl font-extrabold tracking-tight text-foreground max-w-4xl mx-auto leading-[1.1]">
-            Your File, Fixed <br />
+            Fix Your Files <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-              Before the Page Even Loads.
+              Right in Your Browser.
             </span>
           </h1>
           <p className="animate-in fade-in slide-in-from-bottom-4 duration-700 delay-300 fill-mode-both text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
